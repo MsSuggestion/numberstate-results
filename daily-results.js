@@ -1,6 +1,6 @@
 
 
-const DATA_VERSION='2026-11-28.153000';
+const DATA_VERSION='2026-11-28.230000';
 
 
 
@@ -8165,6 +8165,98 @@ const DAILY_RESULTS = `
 2026-11-28|Wisconsin|Pick 4|Midday|9868
 2026-11-28|Oregon|Pick 4|1pm|9289
 2026-11-28|California|Pick 3|Midday|900
+2026-11-28|Arizona|Pick 3|Evening|232
+2026-11-28|Arizona|Pick 4|Evening|3902
+2026-11-28|Arkansas|Pick 3|Evening|282
+2026-11-28|Arkansas|Pick 4|Evening|4116
+2026-11-28|Atlantic Canada|Pick 4|Evening|0889
+2026-11-28|California|Pick 3|Evening|109
+2026-11-28|California|Pick 4|Evening|7568
+2026-11-28|Colorado|Pick 3|Evening|360
+2026-11-28|Connecticut|Pick 3|Evening|149
+2026-11-28|Connecticut|Pick 4|Evening|3164
+2026-11-28|Delaware|Pick 3|Evening|697
+2026-11-28|Delaware|Pick 4|Evening|8394
+2026-11-28|Florida|Pick 3|Evening|117
+2026-11-28|Florida|Pick 4|Evening|0392
+2026-11-28|Georgia|Pick 3|Evening|918
+2026-11-28|Georgia|Pick 4|Evening|5153
+2026-11-28|Georgia|Pick 5|Evening|82089
+2026-11-28|Idaho|Pick 3|Evening|384
+2026-11-28|Idaho|Pick 4|Evening|7555
+2026-11-28|Illinois|Pick 3|Evening|010
+2026-11-28|Illinois|Pick 4|Evening|6379
+2026-11-28|Indiana|Pick 3|Evening|687
+2026-11-28|Indiana|Pick 4|Evening|3795
+2026-11-28|Iowa|Pick 3|Evening|546
+2026-11-28|Iowa|Pick 4|Evening|3963
+2026-11-28|Kansas|Pick 3|Evening|382
+2026-11-28|Kentucky|Pick 3|Evening|495
+2026-11-28|Kentucky|Pick 4|Evening|4504
+2026-11-28|Louisiana|Pick 3|Evening|972
+2026-11-28|Louisiana|Pick 4|Evening|2984
+2026-11-28|Maryland|Pick 3|Evening|961
+2026-11-28|Maryland|Pick 4|Evening|5758
+2026-11-28|Massachusetts|Pick 4|Evening|9496
+2026-11-28|Michigan|Pick 3|Evening|928
+2026-11-28|Michigan|Pick 4|Evening|6938
+2026-11-28|Minnesota|Pick 3|Evening|574
+2026-11-28|Mississippi|Pick 3|Evening|264
+2026-11-28|Mississippi|Pick 4|Evening|1887
+2026-11-28|Missouri|Pick 3|Evening|177
+2026-11-28|Missouri|Pick 4|Evening|3381
+2026-11-28|Nebraska|Pick 3|Evening|248
+2026-11-28|Nebraska|Pick 4|Evening|4778
+2026-11-28|New Jersey|Pick 3|Evening|808
+2026-11-28|New Jersey|Pick 4|Evening|9834
+2026-11-28|New Mexico|Pick 3|Evening|559
+2026-11-28|New Mexico|Pick 4|Evening|9008
+2026-11-28|New York|Pick 3|Evening|050
+2026-11-28|New York|Pick 4|Evening|3930
+2026-11-28|North Carolina|Pick 3|Evening|240
+2026-11-28|North Carolina|Pick 4|Evening|9608
+2026-11-28|Ohio|Pick 3|Evening|693
+2026-11-28|Ohio|Pick 4|Evening|8453
+2026-11-28|Ohio|Pick 5|Evening|14798
+2026-11-28|Oklahoma|Pick 3|Evening|503
+2026-11-28|Ontario|Pick 3|Evening|724
+2026-11-28|Ontario|Pick 4|Evening|0675
+2026-11-28|Pennsylvania|Pick 3|Evening|468
+2026-11-28|Pennsylvania|Pick 4|Evening|0002
+2026-11-28|Pennsylvania|Pick 5|Evening|49200
+2026-11-28|Puerto Rico|Pick 3|Evening|040
+2026-11-28|Puerto Rico|Pick 4|Evening|8298
+2026-11-28|Québec|Pick 3|Evening|577
+2026-11-28|Québec|Pick 4|Evening|6798
+2026-11-28|Rhode Island|Pick 4|Evening|2568
+2026-11-28|South Carolina|Pick 3|Evening|542
+2026-11-28|South Carolina|Pick 4|Evening|6882
+2026-11-28|Tennessee|Pick 3|Evening|021
+2026-11-28|Tennessee|Pick 4|Evening|6246
+2026-11-28|Tri State|Pick 3|Evening|607
+2026-11-28|Tri State|Pick 4|Evening|8088
+2026-11-28|Virginia|Pick 3|Evening|614
+2026-11-28|Virginia|Pick 4|Evening|4489
+2026-11-28|Washington|Pick 3|Evening|571
+2026-11-28|Washington, D.C.|Pick 3|Evening|099
+2026-11-28|Washington, D.C.|Pick 4|Evening|9761
+2026-11-28|West Virginia|Pick 3|Evening|284
+2026-11-28|West Virginia|Pick 4|Evening|7145
+2026-11-28|Western Canada|Pick 3|Evening|152
+2026-11-28|Western Canada|Pick 4|Evening|8243
+2026-11-28|Wisconsin|Pick 3|Evening|462
+2026-11-28|Wisconsin|Pick 4|Evening|6608
+2026-11-28|Texas|Pick 3|Evening|030
+2026-11-28|Texas|Pick 4|Evening|2642
+2026-11-28|Georgia|Pick 3|Night|547
+2026-11-28|Georgia|Pick 4|Night|1252
+2026-11-28|Washington, D.C.|Pick 3|Night|365
+2026-11-28|Washington, D.C.|Pick 4|Night|6366
+2026-11-28|Texas|Pick 3|Night|047
+2026-11-28|Texas|Pick 4|Night|5168
+2026-11-28|Oregon|Pick 4|4pm|7682
+2026-11-28|Oregon|Pick 4|7pm|2795
+2026-11-28|Oregon|Pick 4|10pm|3792
 `.trim().split('\n').map(line=>{
   const [date,state,game,draw,number]=line.split('|');
   return {date,state,game,draw,number,source:'User-supplied results board'};
