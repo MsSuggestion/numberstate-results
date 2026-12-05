@@ -1,6 +1,6 @@
 
 
-const DATA_VERSION='2026-12-05.043000';
+const DATA_VERSION='2026-12-05.153000';
 
 
 
@@ -9223,6 +9223,79 @@ const DAILY_RESULTS = `
 2026-12-04|Oregon|Pick 4|4pm|8548
 2026-12-04|Oregon|Pick 4|7pm|4077
 2026-12-04|Oregon|Pick 4|10pm|3178
+2026-12-05|Arizona|Pick 3|Midday|530
+2026-12-05|Arizona|Pick 4|Midday|6809
+2026-12-05|Arkansas|Pick 3|Midday|512
+2026-12-05|Arkansas|Pick 4|Midday|7302
+2026-12-05|California|Pick 3|Midday|389
+2026-12-05|Colorado|Pick 3|Midday|312
+2026-12-05|Connecticut|Pick 3|Midday|714
+2026-12-05|Connecticut|Pick 4|Midday|5937
+2026-12-05|Delaware|Pick 3|Midday|144
+2026-12-05|Delaware|Pick 4|Midday|8558
+2026-12-05|Florida|Pick 3|Midday|345
+2026-12-05|Florida|Pick 4|Midday|2225
+2026-12-05|Georgia|Pick 3|Midday|683
+2026-12-05|Georgia|Pick 4|Midday|5404
+2026-12-05|Georgia|Pick 5|Midday|82832
+2026-12-05|Idaho|Pick 3|Midday|962
+2026-12-05|Idaho|Pick 4|Midday|4954
+2026-12-05|Illinois|Pick 3|Midday|589
+2026-12-05|Illinois|Pick 4|Midday|7953
+2026-12-05|Indiana|Pick 3|Midday|690
+2026-12-05|Indiana|Pick 4|Midday|1314
+2026-12-05|Iowa|Pick 3|Midday|694
+2026-12-05|Iowa|Pick 4|Midday|5869
+2026-12-05|Kansas|Pick 3|Midday|482
+2026-12-05|Kentucky|Pick 3|Midday|847
+2026-12-05|Kentucky|Pick 4|Midday|0140
+2026-12-05|Maryland|Pick 3|Midday|523
+2026-12-05|Maryland|Pick 4|Midday|4932
+2026-12-05|Massachusetts|Pick 4|Midday|5558
+2026-12-05|Michigan|Pick 3|Midday|439
+2026-12-05|Michigan|Pick 4|Midday|6995
+2026-12-05|Mississippi|Pick 3|Midday|461
+2026-12-05|Mississippi|Pick 4|Midday|6536
+2026-12-05|Missouri|Pick 3|Midday|846
+2026-12-05|Missouri|Pick 4|Midday|4382
+2026-12-05|New Jersey|Pick 3|Midday|301
+2026-12-05|New Jersey|Pick 4|Midday|6716
+2026-12-05|New Mexico|Pick 3|Midday|036
+2026-12-05|New Mexico|Pick 4|Midday|7429
+2026-12-05|New York|Pick 3|Midday|225
+2026-12-05|New York|Pick 4|Midday|1909
+2026-12-05|North Carolina|Pick 3|Midday|344
+2026-12-05|North Carolina|Pick 4|Midday|2543
+2026-12-05|Ohio|Pick 3|Midday|014
+2026-12-05|Ohio|Pick 4|Midday|4444
+2026-12-05|Ohio|Pick 5|Midday|47817
+2026-12-05|Ontario|Pick 3|Midday|504
+2026-12-05|Ontario|Pick 4|Midday|6576
+2026-12-05|Pennsylvania|Pick 3|Midday|990
+2026-12-05|Pennsylvania|Pick 4|Midday|6471
+2026-12-05|Pennsylvania|Pick 5|Midday|67316
+2026-12-05|Puerto Rico|Pick 3|Midday|581
+2026-12-05|Puerto Rico|Pick 4|Midday|9222
+2026-12-05|Rhode Island|Pick 4|Midday|2394
+2026-12-05|South Carolina|Pick 3|Midday|840
+2026-12-05|South Carolina|Pick 4|Midday|5175
+2026-12-05|Tri State|Pick 3|Midday|715
+2026-12-05|Tri State|Pick 4|Midday|6981
+2026-12-05|Virginia|Pick 3|Midday|307
+2026-12-05|Virginia|Pick 4|Midday|3686
+2026-12-05|Washington, D.C.|Pick 3|Midday|160
+2026-12-05|Washington, D.C.|Pick 4|Midday|5034
+2026-12-05|Wisconsin|Pick 3|Midday|427
+2026-12-05|Wisconsin|Pick 4|Midday|9681
+2026-12-05|Tennessee|Pick 3|Morning|192
+2026-12-05|Tennessee|Pick 4|Morning|4228
+2026-12-05|Tennessee|Pick 3|Midday|095
+2026-12-05|Tennessee|Pick 4|Midday|3724
+2026-12-05|Texas|Pick 3|Morning|042
+2026-12-05|Texas|Pick 4|Morning|3458
+2026-12-05|Texas|Pick 3|Day|310
+2026-12-05|Texas|Pick 4|Day|8692
+2026-12-05|Oregon|Pick 4|1pm|7672
 `.trim().split('\n').map(line=>{
   const [date,state,game,draw,number]=line.split('|');
   return {date,state,game,draw,number,source:'User-supplied results board'};
