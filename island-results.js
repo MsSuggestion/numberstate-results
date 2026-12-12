@@ -6619,4 +6619,13 @@ window.ISLAND_RESULTS=`
 2026-12-11|Saint Vincent and the Grenadines|Pick 4|Midday 2|8851
 2026-12-11|Trinidad and Tobago|Pick 4|Midday 2|4094
 2026-12-11|Trinidad and Tobago|Pick 4|Evening 1|4304
+2026-12-11|Caribbean Multi-Island|Pick 3|Evening 1|176
+2026-12-11|Caribbean Multi-Island|Pick 3|Evening 2|633
+2026-12-11|Caribbean Multi-Island|Pick 3|Evening 3|611
+2026-12-11|Caribbean Multi-Island|Pick 4|Evening 1|9579
+2026-12-11|Caribbean Multi-Island|Pick 4|Evening 2|6287
+2026-12-11|Caribbean Multi-Island|Pick 4|Evening 3|6213
+2026-12-11|Jamaica|Pick 3|Drivetime|464
+2026-12-11|Jamaica|Pick 4|Drivetime|8554
+2026-12-11|Trinidad and Tobago|Pick 4|Evening 2|8335
 `;
