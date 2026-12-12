@@ -5380,5 +5380,45 @@
 ],
 "status": "verified",
 "updated": "2026-12-11 15:10 CT"
+},
+"2026-12-12|Tennessee|Pick 3|Morning": {
+"added": "2026-12-12 10:15 CT",
+"history": [],
+"number": "275",
+"sources": [
+"owner board"
+],
+"status": "verified",
+"updated": "2026-12-12 10:15 CT"
+},
+"2026-12-12|Tennessee|Pick 4|Morning": {
+"added": "2026-12-12 10:15 CT",
+"history": [],
+"number": "3040",
+"sources": [
+"owner board"
+],
+"status": "verified",
+"updated": "2026-12-12 10:15 CT"
+},
+"2026-12-12|Texas|Pick 3|Morning": {
+"added": "2026-12-12 10:15 CT",
+"history": [],
+"number": "712",
+"sources": [
+"owner board"
+],
+"status": "verified",
+"updated": "2026-12-12 10:15 CT"
+},
+"2026-12-12|Texas|Pick 4|Morning": {
+"added": "2026-12-12 10:15 CT",
+"history": [],
+"number": "2958",
+"sources": [
+"owner board"
+],
+"status": "verified",
+"updated": "2026-12-12 10:15 CT"
 }
 }
