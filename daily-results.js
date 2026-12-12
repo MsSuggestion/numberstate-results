@@ -1,6 +1,6 @@
 
 
-const DATA_VERSION='2026-12-12.1230';
+const DATA_VERSION='2026-12-12.1240';
 
 
 
@@ -10378,6 +10378,7 @@ const DAILY_RESULTS = `
 2026-12-12|South Carolina|Pick 4|Midday|3453
 2026-12-12|Tri State|Pick 3|Midday|742
 2026-12-12|Tri State|Pick 4|Midday|1764
+2026-12-12|Pennsylvania|Pick 4|Midday|2288
 `.trim().split('\n').map(line=>{
   const [date,state,game,draw,number]=line.split('|');
   return {date,state,game,draw,number,source:'User-supplied results board'};
