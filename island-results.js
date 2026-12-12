@@ -6628,4 +6628,6 @@ window.ISLAND_RESULTS=`
 2026-12-11|Jamaica|Pick 3|Drivetime|464
 2026-12-11|Jamaica|Pick 4|Drivetime|8554
 2026-12-11|Trinidad and Tobago|Pick 4|Evening 2|8335
+2026-12-11|Guyana|Pick 3|Evening 1|068
+2026-12-11|Guyana|Pick 4|Evening 1|8495
 `;
