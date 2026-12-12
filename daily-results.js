@@ -1,6 +1,6 @@
 
 
-const DATA_VERSION='2026-12-11.1926';
+const DATA_VERSION='2026-12-11.2101';
 
 
 
@@ -10286,6 +10286,24 @@ const DAILY_RESULTS = `
 2026-12-11|South Carolina|Pick 4|Evening|3291
 2026-12-11|Tennessee|Pick 3|Evening|794
 2026-12-11|Tennessee|Pick 4|Evening|3895
+2026-12-11|Arizona|Pick 3|Evening|036
+2026-12-11|Arizona|Pick 4|Evening|8112
+2026-12-11|Arkansas|Pick 3|Evening|350
+2026-12-11|Arkansas|Pick 4|Evening|3049
+2026-12-11|California|Pick 3|Evening|736
+2026-12-11|California|Pick 4|Evening|1451
+2026-12-11|Colorado|Pick 3|Evening|749
+2026-12-11|Delaware|Pick 3|Evening|919
+2026-12-11|Delaware|Pick 4|Evening|6889
+2026-12-11|Florida|Pick 3|Evening|924
+2026-12-11|Florida|Pick 4|Evening|7457
+2026-12-11|Maryland|Pick 3|Evening|493
+2026-12-11|Maryland|Pick 4|Evening|8997
+2026-12-11|Massachusetts|Pick 4|Evening|1868
+2026-12-11|Puerto Rico|Pick 3|Evening|951
+2026-12-11|Puerto Rico|Pick 4|Evening|3066
+2026-12-11|Washington, D.C.|Pick 3|Evening|956
+2026-12-11|Washington, D.C.|Pick 4|Evening|4097
 `.trim().split('\n').map(line=>{
   const [date,state,game,draw,number]=line.split('|');
   return {date,state,game,draw,number,source:'User-supplied results board'};
