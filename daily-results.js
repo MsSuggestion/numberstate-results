@@ -1,6 +1,6 @@
 
 
-const DATA_VERSION='2026-12-12.1015';
+const DATA_VERSION='2026-12-12.1230';
 
 
 
@@ -10360,6 +10360,24 @@ const DAILY_RESULTS = `
 2026-12-12|Tennessee|Pick 4|Morning|3040
 2026-12-12|Texas|Pick 3|Morning|712
 2026-12-12|Texas|Pick 4|Morning|2958
+2026-12-12|Georgia|Pick 3|Midday|808
+2026-12-12|Georgia|Pick 4|Midday|5725
+2026-12-12|Indiana|Pick 3|Midday|021
+2026-12-12|Indiana|Pick 4|Midday|3452
+2026-12-12|Iowa|Pick 3|Midday|091
+2026-12-12|Iowa|Pick 4|Midday|3147
+2026-12-12|Maryland|Pick 3|Midday|923
+2026-12-12|Maryland|Pick 4|Midday|0161
+2026-12-12|Michigan|Pick 3|Midday|193
+2026-12-12|Michigan|Pick 4|Midday|1766
+2026-12-12|New Jersey|Pick 3|Midday|730
+2026-12-12|New Jersey|Pick 4|Midday|2903
+2026-12-12|Ohio|Pick 3|Midday|734
+2026-12-12|Ohio|Pick 4|Midday|6424
+2026-12-12|South Carolina|Pick 3|Midday|433
+2026-12-12|South Carolina|Pick 4|Midday|3453
+2026-12-12|Tri State|Pick 3|Midday|742
+2026-12-12|Tri State|Pick 4|Midday|1764
 `.trim().split('\n').map(line=>{
   const [date,state,game,draw,number]=line.split('|');
   return {date,state,game,draw,number,source:'User-supplied results board'};
