@@ -1,6 +1,6 @@
 
 
-const DATA_VERSION='2026-12-12.1240';
+const DATA_VERSION='2026-12-12.1519';
 
 
 
@@ -10378,7 +10378,57 @@ const DAILY_RESULTS = `
 2026-12-12|South Carolina|Pick 4|Midday|3453
 2026-12-12|Tri State|Pick 3|Midday|742
 2026-12-12|Tri State|Pick 4|Midday|1764
-2026-12-12|Pennsylvania|Pick 4|Midday|2288
+2026-12-12|Pennsylvania|Pick 4|Midday|2828
+2026-12-12|Arizona|Pick 3|Midday|809
+2026-12-12|Arizona|Pick 4|Midday|7647
+2026-12-12|Arkansas|Pick 3|Midday|556
+2026-12-12|Arkansas|Pick 4|Midday|1540
+2026-12-12|Connecticut|Pick 3|Midday|122
+2026-12-12|Connecticut|Pick 4|Midday|4189
+2026-12-12|Delaware|Pick 3|Midday|792
+2026-12-12|Delaware|Pick 4|Midday|1252
+2026-12-12|Florida|Pick 3|Midday|992
+2026-12-12|Florida|Pick 4|Midday|8122
+2026-12-12|Idaho|Pick 3|Midday|051
+2026-12-12|Idaho|Pick 4|Midday|5209
+2026-12-12|Illinois|Pick 3|Midday|775
+2026-12-12|Illinois|Pick 4|Midday|4604
+2026-12-12|Kentucky|Pick 3|Midday|782
+2026-12-12|Kentucky|Pick 4|Midday|3350
+2026-12-12|Mississippi|Pick 3|Midday|202
+2026-12-12|Mississippi|Pick 4|Midday|8056
+2026-12-12|Missouri|Pick 3|Midday|246
+2026-12-12|Missouri|Pick 4|Midday|9081
+2026-12-12|New Mexico|Pick 3|Midday|884
+2026-12-12|New Mexico|Pick 4|Midday|1045
+2026-12-12|New York|Pick 3|Midday|646
+2026-12-12|New York|Pick 4|Midday|2873
+2026-12-12|North Carolina|Pick 3|Midday|703
+2026-12-12|North Carolina|Pick 4|Midday|3499
+2026-12-12|Ontario|Pick 3|Midday|383
+2026-12-12|Ontario|Pick 4|Midday|6977
+2026-12-12|Pennsylvania|Pick 3|Midday|497
+2026-12-12|Puerto Rico|Pick 3|Midday|371
+2026-12-12|Puerto Rico|Pick 4|Midday|8727
+2026-12-12|Virginia|Pick 3|Midday|689
+2026-12-12|Virginia|Pick 4|Midday|3347
+2026-12-12|Washington, D.C.|Pick 3|Midday|033
+2026-12-12|Washington, D.C.|Pick 4|Midday|7584
+2026-12-12|Wisconsin|Pick 3|Midday|870
+2026-12-12|Wisconsin|Pick 4|Midday|5414
+2026-12-12|California|Pick 3|Midday|143
+2026-12-12|Colorado|Pick 3|Midday|237
+2026-12-12|Kansas|Pick 3|Midday|229
+2026-12-12|Massachusetts|Pick 4|Midday|1155
+2026-12-12|Rhode Island|Pick 4|Midday|4976
+2026-12-12|Oregon|Pick 4|1pm|9947
+2026-12-12|Texas|Pick 3|Day|766
+2026-12-12|Texas|Pick 4|Day|0914
+2026-12-12|Tennessee|Pick 3|Midday|696
+2026-12-12|Tennessee|Pick 4|Midday|9238
+2026-12-12|Georgia|Pick 5|Midday|42187
+2026-12-12|Ohio|Pick 5|Midday|03923
+2026-12-12|Pennsylvania|Pick 5|Midday|85050
 `.trim().split('\n').map(line=>{
   const [date,state,game,draw,number]=line.split('|');
   return {date,state,game,draw,number,source:'User-supplied results board'};
