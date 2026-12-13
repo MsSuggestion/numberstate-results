@@ -3926,6 +3926,7 @@ window.ISLAND_RESULTS=`
 2026-09-04|Caribbean Multi-Island|Pick 4|Midday|6695
 2026-09-04|Caribbean Multi-Island|Pick 4|Morning|4183
 2026-09-04|Caribbean Multi-Island|Pick 4|Sunset|2989
+2026-09-04|Caribbean Multi-Island|Pick 4|Evening 3rd prize|2222
 2026-09-04|Jamaica|Pick 3|Drivetime|834
 2026-09-04|Jamaica|Pick 3|Earlybird|078
 2026-09-04|Jamaica|Pick 3|Evening|911
