@@ -7321,6 +7321,17 @@
 "status": "verified",
 "updated": "2026-12-13 13:23 CT"
 },
+"2026-12-13|Delaware|Pick 5|Evening": {
+"added": "2026-12-13 19:55 CT",
+"history": [],
+"number": "84376",
+"sources": [
+"owner board",
+"owner board"
+],
+"status": "verified",
+"updated": "2026-12-13 19:55 CT"
+},
 "2026-12-13|Delaware|Pick 5|Midday": {
 "added": "2026-12-13 14:04 CT",
 "history": [],
@@ -7586,6 +7597,17 @@
 "status": "verified",
 "updated": "2026-12-13 13:23 CT"
 },
+"2026-12-13|Maryland|Pick 5|Evening": {
+"added": "2026-12-13 19:55 CT",
+"history": [],
+"number": "40953",
+"sources": [
+"owner board",
+"owner board"
+],
+"status": "verified",
+"updated": "2026-12-13 19:55 CT"
+},
 "2026-12-13|Maryland|Pick 5|Midday": {
 "added": "2026-12-13 14:04 CT",
 "history": [],
@@ -7647,6 +7669,17 @@
 ],
 "status": "verified",
 "updated": "2026-12-13 13:23 CT"
+},
+"2026-12-13|Michigan|Pick 5|Evening": {
+"added": "2026-12-13 19:55 CT",
+"history": [],
+"number": "87311",
+"sources": [
+"owner board",
+"owner board"
+],
+"status": "verified",
+"updated": "2026-12-13 19:55 CT"
 },
 "2026-12-13|Michigan|Pick 5|Midday": {
 "added": "2026-12-13 14:04 CT",
@@ -8145,6 +8178,17 @@
 ],
 "status": "verified",
 "updated": "2026-12-13 14:04 CT"
+},
+"2026-12-13|Washington, D.C.|Pick 5|Evening": {
+"added": "2026-12-13 19:55 CT",
+"history": [],
+"number": "36781",
+"sources": [
+"owner board",
+"owner board"
+],
+"status": "verified",
+"updated": "2026-12-13 19:55 CT"
 },
 "2026-12-13|Washington, D.C.|Pick 5|Midday": {
 "added": "2026-12-13 14:04 CT",
