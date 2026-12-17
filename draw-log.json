@@ -14786,5 +14786,27 @@
 ],
 "status": "verified",
 "updated": "2026-12-17 09:50 CT"
+},
+"2026-12-17|Texas|Pick 3|Morning": {
+"added": "2026-12-17 10:15 CT",
+"history": [],
+"number": "166",
+"sources": [
+"results board",
+"owner paste"
+],
+"status": "verified",
+"updated": "2026-12-17 10:15 CT"
+},
+"2026-12-17|Texas|Pick 4|Morning": {
+"added": "2026-12-17 10:15 CT",
+"history": [],
+"number": "1725",
+"sources": [
+"results board",
+"owner paste"
+],
+"status": "verified",
+"updated": "2026-12-17 10:15 CT"
 }
 }
