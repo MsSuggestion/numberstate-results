@@ -12961,6 +12961,17 @@
 "status": "verified",
 "updated": "2026-12-16 16:26 CT"
 },
+"2026-12-16|Georgia|Pick 3|Evening": {
+"added": "2026-12-16 18:20 CT",
+"history": [],
+"number": "934",
+"sources": [
+"User-supplied results board",
+"Owner paste Dec 16 evening"
+],
+"status": "verified",
+"updated": "2026-12-16 18:20 CT"
+},
 "2026-12-16|Georgia|Pick 3|Midday": {
 "added": "2026-12-16 16:26 CT",
 "history": [],
@@ -12972,6 +12983,17 @@
 "status": "verified",
 "updated": "2026-12-16 16:26 CT"
 },
+"2026-12-16|Georgia|Pick 4|Evening": {
+"added": "2026-12-16 18:20 CT",
+"history": [],
+"number": "9650",
+"sources": [
+"User-supplied results board",
+"Owner paste Dec 16 evening"
+],
+"status": "verified",
+"updated": "2026-12-16 18:20 CT"
+},
 "2026-12-16|Georgia|Pick 4|Midday": {
 "added": "2026-12-16 16:26 CT",
 "history": [],
@@ -12982,6 +13004,17 @@
 ],
 "status": "verified",
 "updated": "2026-12-16 16:26 CT"
+},
+"2026-12-16|Georgia|Pick 5|Evening": {
+"added": "2026-12-16 18:20 CT",
+"history": [],
+"number": "24657",
+"sources": [
+"User-supplied results board",
+"Owner paste Dec 16 evening"
+],
+"status": "verified",
+"updated": "2026-12-16 18:20 CT"
 },
 "2026-12-16|Georgia|Pick 5|Midday": {
 "added": "2026-12-16 16:26 CT",
@@ -13390,6 +13423,17 @@
 "status": "verified",
 "updated": "2026-12-16 16:26 CT"
 },
+"2026-12-16|Oregon|Pick 4|4pm": {
+"added": "2026-12-16 18:20 CT",
+"history": [],
+"number": "5665",
+"sources": [
+"User-supplied results board",
+"Owner paste Dec 16 evening"
+],
+"status": "verified",
+"updated": "2026-12-16 18:20 CT"
+},
 "2026-12-16|Pennsylvania|Pick 3|Midday": {
 "added": "2026-12-16 16:26 CT",
 "history": [],
@@ -13456,6 +13500,17 @@
 "status": "verified",
 "updated": "2026-12-16 16:26 CT"
 },
+"2026-12-16|South Carolina|Pick 3|Evening": {
+"added": "2026-12-16 18:20 CT",
+"history": [],
+"number": "528",
+"sources": [
+"User-supplied results board",
+"Owner paste Dec 16 evening"
+],
+"status": "verified",
+"updated": "2026-12-16 18:20 CT"
+},
 "2026-12-16|South Carolina|Pick 3|Midday": {
 "added": "2026-12-16 16:26 CT",
 "history": [],
@@ -13466,6 +13521,17 @@
 ],
 "status": "verified",
 "updated": "2026-12-16 16:26 CT"
+},
+"2026-12-16|South Carolina|Pick 4|Evening": {
+"added": "2026-12-16 18:20 CT",
+"history": [],
+"number": "0468",
+"sources": [
+"User-supplied results board",
+"Owner paste Dec 16 evening"
+],
+"status": "verified",
+"updated": "2026-12-16 18:20 CT"
 },
 "2026-12-16|South Carolina|Pick 4|Midday": {
 "added": "2026-12-16 16:26 CT",
@@ -13533,6 +13599,17 @@
 "status": "verified",
 "updated": "2026-12-16 16:26 CT"
 },
+"2026-12-16|Texas|Pick 3|Evening": {
+"added": "2026-12-16 18:20 CT",
+"history": [],
+"number": "005",
+"sources": [
+"User-supplied results board",
+"Owner paste Dec 16 evening"
+],
+"status": "verified",
+"updated": "2026-12-16 18:20 CT"
+},
 "2026-12-16|Texas|Pick 3|Morning": {
 "added": "2026-12-16 10:19 CT",
 "history": [],
@@ -13555,6 +13632,17 @@
 "status": "verified",
 "updated": "2026-12-16 16:26 CT"
 },
+"2026-12-16|Texas|Pick 4|Evening": {
+"added": "2026-12-16 18:20 CT",
+"history": [],
+"number": "5144",
+"sources": [
+"User-supplied results board",
+"Owner paste Dec 16 evening"
+],
+"status": "verified",
+"updated": "2026-12-16 18:20 CT"
+},
 "2026-12-16|Texas|Pick 4|Morning": {
 "added": "2026-12-16 10:19 CT",
 "history": [],
@@ -13566,6 +13654,17 @@
 "status": "verified",
 "updated": "2026-12-16 10:19 CT"
 },
+"2026-12-16|Tri State|Pick 3|Evening": {
+"added": "2026-12-16 18:20 CT",
+"history": [],
+"number": "963",
+"sources": [
+"User-supplied results board",
+"Owner paste Dec 16 evening"
+],
+"status": "verified",
+"updated": "2026-12-16 18:20 CT"
+},
 "2026-12-16|Tri State|Pick 3|Midday": {
 "added": "2026-12-16 16:26 CT",
 "history": [],
@@ -13576,6 +13675,17 @@
 ],
 "status": "verified",
 "updated": "2026-12-16 16:26 CT"
+},
+"2026-12-16|Tri State|Pick 4|Evening": {
+"added": "2026-12-16 18:20 CT",
+"history": [],
+"number": "6342",
+"sources": [
+"User-supplied results board",
+"Owner paste Dec 16 evening"
+],
+"status": "verified",
+"updated": "2026-12-16 18:20 CT"
 },
 "2026-12-16|Tri State|Pick 4|Midday": {
 "added": "2026-12-16 16:26 CT",
@@ -13653,6 +13763,28 @@
 ],
 "status": "verified",
 "updated": "2026-12-16 16:26 CT"
+},
+"2026-12-16|West Virginia|Pick 3|Evening": {
+"added": "2026-12-16 18:20 CT",
+"history": [],
+"number": "044",
+"sources": [
+"User-supplied results board",
+"Owner paste Dec 16 evening"
+],
+"status": "verified",
+"updated": "2026-12-16 18:20 CT"
+},
+"2026-12-16|West Virginia|Pick 4|Evening": {
+"added": "2026-12-16 18:20 CT",
+"history": [],
+"number": "4962",
+"sources": [
+"User-supplied results board",
+"Owner paste Dec 16 evening"
+],
+"status": "verified",
+"updated": "2026-12-16 18:20 CT"
 },
 "2026-12-16|Wisconsin|Pick 3|Midday": {
 "added": "2026-12-16 16:26 CT",
