@@ -7184,4 +7184,10 @@ window.ISLAND_RESULTS=`
 2026-12-19|Saint Lucia|Pick 3|Midday 3|274
 2026-12-19|Saint Lucia|Pick 4|Midday 2|0922
 2026-12-19|Trinidad and Tobago|Pick 4|Midday 2|6588
+2026-12-19|Guyana|Pick 3|Midday 1|708
+2026-12-19|Guyana|Pick 4|Midday 1|7923
+2026-12-19|Saint Vincent and the Grenadines|Pick 3|Midday 4|089
+2026-12-19|Saint Vincent and the Grenadines|Pick 3|Midday 5|476
+2026-12-19|Saint Vincent and the Grenadines|Pick 3|Midday 6|231
+2026-12-19|Saint Vincent and the Grenadines|Pick 4|Midday 2|4573
 `;
