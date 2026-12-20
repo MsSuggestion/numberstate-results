@@ -1,6 +1,6 @@
 
 
-const DATA_VERSION='2026-12-19.2016';
+const DATA_VERSION='2026-12-19.2121';
 
 
 
@@ -11594,6 +11594,20 @@ const DAILY_RESULTS = `
 2026-12-19|Tri State|Pick 4|Evening|6374
 2026-12-19|Washington, D.C.|Pick 3|Evening|890
 2026-12-19|Washington, D.C.|Pick 4|Evening|8071
+2026-12-19|Arizona|Pick 3|Evening|882
+2026-12-19|Arizona|Pick 4|Evening|7352
+2026-12-19|California|Pick 3|Evening|358
+2026-12-19|California|Pick 4|Evening|5870
+2026-12-19|Colorado|Pick 3|Evening|664
+2026-12-19|Florida|Pick 3|Evening|705
+2026-12-19|Florida|Pick 4|Evening|4731
+2026-12-19|Idaho|Pick 3|Evening|234
+2026-12-19|Idaho|Pick 4|Evening|4008
+2026-12-19|Massachusetts|Pick 4|Evening|6834
+2026-12-19|Nebraska|Pick 3|Evening|771
+2026-12-19|Nebraska|Pick 4|Evening|1085
+2026-12-19|Oklahoma|Pick 3|Evening|562
+2026-12-19|Oregon|Pick 4|7pm|2992
 `.trim().split('\n').map(line=>{
   const [date,state,game,draw,number]=line.split('|');
   return {date,state,game,draw,number,source:'User-supplied results board'};
