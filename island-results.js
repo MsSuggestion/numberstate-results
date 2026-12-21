@@ -7245,4 +7245,13 @@ window.ISLAND_RESULTS=`
 2026-12-20|Trinidad and Tobago|Pick 4|Midday 1|4307
 2026-12-20|Trinidad and Tobago|Pick 4|Midday 2|8674
 2026-12-20|Trinidad and Tobago|Pick 4|Evening 1|6394
+2026-12-20|Caribbean Multi-Island|Pick 3|Evening 1|985
+2026-12-20|Caribbean Multi-Island|Pick 3|Evening 2|453
+2026-12-20|Caribbean Multi-Island|Pick 3|Evening 3|365
+2026-12-20|Caribbean Multi-Island|Pick 4|Evening 1|1246
+2026-12-20|Caribbean Multi-Island|Pick 4|Evening 2|7757
+2026-12-20|Caribbean Multi-Island|Pick 4|Evening 3|4041
+2026-12-20|Jamaica|Pick 3|Drivetime|987
+2026-12-20|Jamaica|Pick 4|Drivetime|0242
+2026-12-20|Trinidad and Tobago|Pick 4|Evening 2|9023
 `;
