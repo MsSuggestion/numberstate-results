@@ -22321,5 +22321,45 @@
 ],
 "status": "verified",
 "updated": "2026-12-20 14:11 CT"
+},
+"2026-12-21|Tennessee|Pick 3|Morning": {
+"added": "2026-12-21 10:32 CT",
+"history": [],
+"number": "719",
+"sources": [
+"lotterypost"
+],
+"status": "verified",
+"updated": "2026-12-21 10:32 CT"
+},
+"2026-12-21|Tennessee|Pick 4|Morning": {
+"added": "2026-12-21 10:32 CT",
+"history": [],
+"number": "1458",
+"sources": [
+"lotterypost"
+],
+"status": "verified",
+"updated": "2026-12-21 10:32 CT"
+},
+"2026-12-21|Texas|Pick 3|Morning": {
+"added": "2026-12-21 10:32 CT",
+"history": [],
+"number": "290",
+"sources": [
+"lotterypost"
+],
+"status": "verified",
+"updated": "2026-12-21 10:32 CT"
+},
+"2026-12-21|Texas|Pick 4|Morning": {
+"added": "2026-12-21 10:32 CT",
+"history": [],
+"number": "7410",
+"sources": [
+"lotterypost"
+],
+"status": "verified",
+"updated": "2026-12-21 10:32 CT"
 }
 }
