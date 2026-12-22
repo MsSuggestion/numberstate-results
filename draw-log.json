@@ -24069,6 +24069,138 @@
 "status": "verified",
 "updated": "2026-12-21 15:50 CT"
 },
+"2026-12-22|Arizona|Pick 3|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "596",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Arizona|Pick 4|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "9934",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Arkansas|Pick 3|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "652",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Arkansas|Pick 4|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "6607",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Connecticut|Pick 3|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "932",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Connecticut|Pick 4|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "6476",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Delaware|Pick 3|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "546",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Delaware|Pick 4|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "3081",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Delaware|Pick 5|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "38680",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Florida|Pick 3|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "574",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Florida|Pick 4|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "9982",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Florida|Pick 5|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "18282",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
 "2026-12-22|Georgia|Pick 3|Midday": {
 "added": "2026-12-22 11:45 CT",
 "history": [],
@@ -24102,27 +24234,444 @@
 "status": "verified",
 "updated": "2026-12-22 11:45 CT"
 },
-"2026-12-22|Missouri|Pick 4|Midday": {
-"added": "2026-12-22 13:03 CT",
+"2026-12-22|Germany|Pick 5|Evening": {
+"added": "2026-12-22 14:24 CT",
 "history": [],
-"number": "7770",
+"number": "01370",
 "sources": [
-"owner",
-"owner"
+"lotterypost",
+"board"
 ],
 "status": "verified",
-"updated": "2026-12-22 13:03 CT"
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Illinois|Pick 3|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "542",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Illinois|Pick 4|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "5643",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Indiana|Pick 3|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "656",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Indiana|Pick 4|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "0366",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Kansas|Pick 3|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "704",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Kentucky|Pick 3|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "050",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Kentucky|Pick 4|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "7872",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Maryland|Pick 3|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "973",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Maryland|Pick 4|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "0708",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Maryland|Pick 5|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "27870",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Massachusetts|Pick 4|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "4159",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Michigan|Pick 3|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "890",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Michigan|Pick 4|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "4355",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Michigan|Pick 5|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "37194",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Missouri|Pick 3|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "789",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Missouri|Pick 4|Midday": {
+"added": "2026-12-22 13:03 CT",
+"history": [
+{
+"at": "2026-12-22 14:24 CT",
+"was": "7770"
+}
+],
+"number": "7077",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|New Jersey|Pick 3|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "296",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|New Jersey|Pick 4|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "7806",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
 },
 "2026-12-22|New Mexico|Pick 3|Midday": {
 "added": "2026-12-22 14:13 CT",
-"history": [],
-"number": "980",
+"history": [
+{
+"at": "2026-12-22 14:24 CT",
+"was": "980"
+}
+],
+"number": "098",
 "sources": [
-"owner",
-"owner"
+"lotterypost",
+"board"
 ],
 "status": "verified",
-"updated": "2026-12-22 14:13 CT"
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|New Mexico|Pick 4|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "5064",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|New York|Pick 3|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "425",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|New York|Pick 4|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "1361",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|North Carolina|Pick 3|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "505",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|North Carolina|Pick 4|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "7912",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Ohio|Pick 3|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "709",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Ohio|Pick 4|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "5104",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Ohio|Pick 5|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "68620",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Ontario|Pick 3|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "179",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Ontario|Pick 4|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "1476",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Pennsylvania|Pick 3|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "419",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Pennsylvania|Pick 4|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "0276",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Pennsylvania|Pick 5|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "02185",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Puerto Rico|Pick 3|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "548",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Puerto Rico|Pick 4|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "1820",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Rhode Island|Pick 4|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "3959",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|South Carolina|Pick 3|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "235",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|South Carolina|Pick 4|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "6828",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Tennessee|Pick 3|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "395",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
 },
 "2026-12-22|Tennessee|Pick 3|Morning": {
 "added": "2026-12-22 10:33 CT",
@@ -24134,6 +24683,17 @@
 ],
 "status": "verified",
 "updated": "2026-12-22 10:33 CT"
+},
+"2026-12-22|Tennessee|Pick 4|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "3759",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
 },
 "2026-12-22|Tennessee|Pick 4|Morning": {
 "added": "2026-12-22 10:33 CT",
@@ -24170,14 +24730,19 @@
 },
 "2026-12-22|Texas|Pick 4|Day": {
 "added": "2026-12-22 12:44 CT",
-"history": [],
-"number": "0885",
+"history": [
+{
+"at": "2026-12-22 14:24 CT",
+"was": "0885"
+}
+],
+"number": "0858",
 "sources": [
-"owner",
-"owner"
+"lotterypost",
+"board"
 ],
 "status": "verified",
-"updated": "2026-12-22 12:44 CT"
+"updated": "2026-12-22 14:24 CT"
 },
 "2026-12-22|Texas|Pick 4|Morning": {
 "added": "2026-12-22 10:33 CT",
@@ -24189,6 +24754,94 @@
 ],
 "status": "verified",
 "updated": "2026-12-22 10:33 CT"
+},
+"2026-12-22|Tri State|Pick 3|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "417",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Tri State|Pick 4|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "9610",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Virginia|Pick 3|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "428",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Virginia|Pick 4|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "9897",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Virginia|Pick 5|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "57314",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Washington, D.C.|Pick 3|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "509",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Washington, D.C.|Pick 4|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "0779",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Washington, D.C.|Pick 5|Midday": {
+"added": "2026-12-22 14:24 CT",
+"history": [],
+"number": "61738",
+"sources": [
+"lotterypost",
+"board"
+],
+"status": "verified",
+"updated": "2026-12-22 14:24 CT"
 },
 "2026-12-22|Wisconsin|Pick 3|Midday": {
 "added": "2026-12-22 14:07 CT",
