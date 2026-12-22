@@ -7385,4 +7385,6 @@ window.ISLAND_RESULTS=`
 2026-12-22|Saint Vincent and the Grenadines|Pick 4|Midday 2|0440
 2026-12-22|Trinidad and Tobago|Pick 4|Midday 2|6613
 2026-12-22|Trinidad and Tobago|Pick 4|Evening 1|3735
+2026-12-22|Grenada|Pick 3|Evening 1|893
+2026-12-22|Grenada|Pick 4|Evening 1|1233
 `;
