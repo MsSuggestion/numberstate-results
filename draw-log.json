@@ -25844,6 +25844,17 @@
 "status": "verified",
 "updated": "2026-12-22 14:24 CT"
 },
+"2026-12-22|Washington, D.C.|Pick 3|Evening": {
+"added": "2026-12-23 07:00 CT",
+"history": [],
+"number": "667",
+"sources": [
+"results board",
+"owner paste"
+],
+"status": "verified",
+"updated": "2026-12-23 07:00 CT"
+},
 "2026-12-22|Washington, D.C.|Pick 3|Midday": {
 "added": "2026-12-22 14:24 CT",
 "history": [],
@@ -25855,6 +25866,28 @@
 "status": "verified",
 "updated": "2026-12-22 14:24 CT"
 },
+"2026-12-22|Washington, D.C.|Pick 3|Night": {
+"added": "2026-12-23 07:00 CT",
+"history": [],
+"number": "209",
+"sources": [
+"results board",
+"owner paste"
+],
+"status": "verified",
+"updated": "2026-12-23 07:00 CT"
+},
+"2026-12-22|Washington, D.C.|Pick 4|Evening": {
+"added": "2026-12-23 07:00 CT",
+"history": [],
+"number": "8375",
+"sources": [
+"results board",
+"owner paste"
+],
+"status": "verified",
+"updated": "2026-12-23 07:00 CT"
+},
 "2026-12-22|Washington, D.C.|Pick 4|Midday": {
 "added": "2026-12-22 14:24 CT",
 "history": [],
@@ -25865,6 +25898,28 @@
 ],
 "status": "verified",
 "updated": "2026-12-22 14:24 CT"
+},
+"2026-12-22|Washington, D.C.|Pick 4|Night": {
+"added": "2026-12-23 07:00 CT",
+"history": [],
+"number": "2974",
+"sources": [
+"results board",
+"owner paste"
+],
+"status": "verified",
+"updated": "2026-12-23 07:00 CT"
+},
+"2026-12-22|Washington, D.C.|Pick 5|Evening": {
+"added": "2026-12-23 07:00 CT",
+"history": [],
+"number": "15071",
+"sources": [
+"results board",
+"owner paste"
+],
+"status": "verified",
+"updated": "2026-12-23 07:00 CT"
 },
 "2026-12-22|Washington, D.C.|Pick 5|Midday": {
 "added": "2026-12-22 14:24 CT",
