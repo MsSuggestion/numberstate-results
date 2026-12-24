@@ -7496,4 +7496,48 @@ window.ISLAND_RESULTS=`
 2026-12-23|Saint Vincent and the Grenadines|Pick 3|Evening 2|724
 2026-12-23|Saint Vincent and the Grenadines|Pick 3|Evening 3|682
 2026-12-23|Saint Vincent and the Grenadines|Pick 4|Evening 1|7797
+2026-12-24|Caribbean Multi-Island|Pick 3|Midday 1|196
+2026-12-24|Caribbean Multi-Island|Pick 3|Midday 2|409
+2026-12-24|Caribbean Multi-Island|Pick 3|Midday 3|816
+2026-12-24|Caribbean Multi-Island|Pick 3|Midday 4|437
+2026-12-24|Caribbean Multi-Island|Pick 3|Midday 5|083
+2026-12-24|Caribbean Multi-Island|Pick 3|Midday 6|749
+2026-12-24|Caribbean Multi-Island|Pick 4|Midday 1|4217
+2026-12-24|Caribbean Multi-Island|Pick 4|Midday 2|7638
+2026-12-24|Caribbean Multi-Island|Pick 4|Midday 3|3969
+2026-12-24|Caribbean Multi-Island|Pick 4|Midday 4|6116
+2026-12-24|Caribbean Multi-Island|Pick 4|Midday 5|1311
+2026-12-24|Caribbean Multi-Island|Pick 4|Midday 6|9621
+2026-12-24|Dominica|Pick 3|Midday 1|844
+2026-12-24|Dominica|Pick 3|Midday 2|519
+2026-12-24|Dominica|Pick 3|Midday 3|851
+2026-12-24|Dominica|Pick 4|Midday 1|2292
+2026-12-24|Dominica|Pick 4|Midday 2|0638
+2026-12-24|Grenada|Pick 3|Midday 1|996
+2026-12-24|Grenada|Pick 3|Midday 2|578
+2026-12-24|Grenada|Pick 4|Midday 1|4133
+2026-12-24|Grenada|Pick 4|Midday 2|7840
+2026-12-24|Guyana|Pick 3|Midday 1|499
+2026-12-24|Guyana|Pick 4|Midday 1|1552
+2026-12-24|Saint Lucia|Pick 3|Midday 1|872
+2026-12-24|Saint Lucia|Pick 3|Midday 2|087
+2026-12-24|Saint Lucia|Pick 3|Midday 3|174
+2026-12-24|Saint Lucia|Pick 4|Midday 1|1131
+2026-12-24|Saint Lucia|Pick 4|Midday 2|5294
+2026-12-24|Saint Vincent and the Grenadines|Pick 3|Midday 1|810
+2026-12-24|Saint Vincent and the Grenadines|Pick 3|Midday 2|770
+2026-12-24|Saint Vincent and the Grenadines|Pick 3|Midday 3|794
+2026-12-24|Saint Vincent and the Grenadines|Pick 3|Midday 4|231
+2026-12-24|Saint Vincent and the Grenadines|Pick 3|Midday 5|326
+2026-12-24|Saint Vincent and the Grenadines|Pick 3|Midday 6|464
+2026-12-24|Saint Vincent and the Grenadines|Pick 4|Midday 1|9243
+2026-12-24|Saint Vincent and the Grenadines|Pick 4|Midday 2|9276
+2026-12-24|Trinidad and Tobago|Pick 4|Midday 1|0346
+2026-12-24|Trinidad and Tobago|Pick 4|Midday 2|9473
+2026-12-24|Jamaica|Pick 3|Earlybird|718
+2026-12-24|Jamaica|Pick 3|Morning|190
+2026-12-24|Jamaica|Pick 3|Midday|243
+2026-12-24|Jamaica|Pick 4|Earlybird|3870
+2026-12-24|Jamaica|Pick 4|Morning|1407
+2026-12-24|Jamaica|Pick 4|Midday|5178
 `;
