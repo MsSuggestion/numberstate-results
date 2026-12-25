@@ -7568,4 +7568,10 @@ window.ISLAND_RESULTS=`
 2026-12-24|Saint Lucia|Pick 4|Evening 1|0521
 2026-12-24|Trinidad and Tobago|Pick 4|Evening 1|1899
 2026-12-24|Trinidad and Tobago|Pick 4|Evening 2|8282
+2026-12-24|Jamaica|Pick 3|Evening|536
+2026-12-24|Jamaica|Pick 4|Evening|9487
+2026-12-24|Saint Vincent and the Grenadines|Pick 3|Evening 1|731
+2026-12-24|Saint Vincent and the Grenadines|Pick 3|Evening 2|560
+2026-12-24|Saint Vincent and the Grenadines|Pick 3|Evening 3|723
+2026-12-24|Saint Vincent and the Grenadines|Pick 4|Evening 1|8805
 `;

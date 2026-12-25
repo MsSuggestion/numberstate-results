@@ -1,6 +1,6 @@
 
 
-const DATA_VERSION='2026-12-24.1918';
+const DATA_VERSION='2026-12-25.0351';
 
 
 
@@ -12370,6 +12370,79 @@ const DAILY_RESULTS = `
 2026-12-24|Washington, D.C.|Pick 3|Evening|915
 2026-12-24|West Virginia|Pick 3|Evening|236
 2026-12-24|West Virginia|Pick 4|Evening|8263
+2026-12-24|Arizona|Pick 3|Evening|435
+2026-12-24|Arizona|Pick 4|Evening|4299
+2026-12-24|California|Pick 3|Midday|556
+2026-12-24|California|Pick 3|Evening|454
+2026-12-24|California|Pick 4|Evening|0679
+2026-12-24|Colorado|Pick 3|Midday|819
+2026-12-24|Colorado|Pick 3|Evening|865
+2026-12-24|Connecticut|Pick 3|Evening|995
+2026-12-24|Connecticut|Pick 4|Evening|6550
+2026-12-24|Florida|Pick 3|Evening|198
+2026-12-24|Florida|Pick 4|Evening|5609
+2026-12-24|Idaho|Pick 3|Midday|128
+2026-12-24|Idaho|Pick 3|Evening|287
+2026-12-24|Idaho|Pick 4|Midday|4895
+2026-12-24|Idaho|Pick 4|Evening|5397
+2026-12-24|Illinois|Pick 3|Evening|761
+2026-12-24|Illinois|Pick 4|Evening|1787
+2026-12-24|Indiana|Pick 3|Evening|533
+2026-12-24|Indiana|Pick 4|Evening|6793
+2026-12-24|Iowa|Pick 3|Midday|076
+2026-12-24|Iowa|Pick 3|Evening|418
+2026-12-24|Iowa|Pick 4|Midday|8544
+2026-12-24|Iowa|Pick 4|Evening|9861
+2026-12-24|Kansas|Pick 3|Evening|694
+2026-12-24|Kentucky|Pick 3|Evening|810
+2026-12-24|Kentucky|Pick 4|Evening|5552
+2026-12-24|Louisiana|Pick 3|Evening|095
+2026-12-24|Louisiana|Pick 4|Evening|5301
+2026-12-24|Massachusetts|Pick 4|Evening|2450
+2026-12-24|Michigan|Pick 3|Evening|446
+2026-12-24|Michigan|Pick 4|Evening|7744
+2026-12-24|Mississippi|Pick 3|Midday|473
+2026-12-24|Mississippi|Pick 3|Evening|664
+2026-12-24|Mississippi|Pick 4|Midday|3829
+2026-12-24|Mississippi|Pick 4|Evening|2865
+2026-12-24|Missouri|Pick 3|Evening|002
+2026-12-24|Missouri|Pick 4|Evening|1095
+2026-12-24|Nebraska|Pick 3|Evening|961
+2026-12-24|Nebraska|Pick 4|Evening|8596
+2026-12-24|New Jersey|Pick 3|Evening|312
+2026-12-24|New Jersey|Pick 4|Evening|6334
+2026-12-24|New Mexico|Pick 3|Midday|067
+2026-12-24|New Mexico|Pick 3|Evening|246
+2026-12-24|New Mexico|Pick 4|Midday|9462
+2026-12-24|New Mexico|Pick 4|Evening|8519
+2026-12-24|New York|Pick 3|Evening|265
+2026-12-24|New York|Pick 4|Evening|9007
+2026-12-24|North Carolina|Pick 3|Midday|487
+2026-12-24|North Carolina|Pick 3|Evening|198
+2026-12-24|North Carolina|Pick 4|Midday|1966
+2026-12-24|North Carolina|Pick 4|Evening|9048
+2026-12-24|Oklahoma|Pick 3|Evening|514
+2026-12-24|Ontario|Pick 3|Evening|380
+2026-12-24|Ontario|Pick 4|Evening|4405
+2026-12-24|Québec|Pick 3|Evening|225
+2026-12-24|Québec|Pick 4|Evening|2142
+2026-12-24|Virginia|Pick 3|Evening|798
+2026-12-24|Virginia|Pick 4|Evening|0640
+2026-12-24|Washington|Pick 3|Evening|547
+2026-12-24|Western Canada|Pick 3|Evening|328
+2026-12-24|Western Canada|Pick 4|Evening|2071
+2026-12-24|Wisconsin|Pick 3|Evening|008
+2026-12-24|Wisconsin|Pick 4|Evening|8954
+2026-12-24|Atlantic Canada|Pick 4|Evening|8997
+2026-12-24|Georgia|Pick 3|Night|999
+2026-12-24|Georgia|Pick 4|Night|4106
+2026-12-24|Texas|Pick 3|Night|480
+2026-12-24|Texas|Pick 4|Night|5139
+2026-12-24|Washington, D.C.|Pick 3|Night|774
+2026-12-24|Washington, D.C.|Pick 4|Evening|9667
+2026-12-24|Washington, D.C.|Pick 4|Night|1824
+2026-12-24|Oregon|Pick 4|7pm|9662
+2026-12-24|Oregon|Pick 4|10pm|2695
 `.trim().split('\n').map(line=>{
   const [date,state,game,draw,number]=line.split('|');
   return {date,state,game,draw,number,source:'User-supplied results board'};
