@@ -12,5 +12,7 @@ Numbers keep their leading zeros. Updated through Dec 25, 2026.
 | north-carolina.txt | nclottery.com | Oct 6, 2006 | Apr 17, 2009 | — |
 | virginia.txt | valottery.com | May 22, 1989 | Sep 30, 1991 | Jun 5, 2023 |
 
+| (other states).txt | DrawAnalytics free API (drawanalytics.com) | mostly 2015 on | | |
+
 Notes: Ohio files before 2007 have gaps and July 2025 is short; Ohio Dec 14–25, 2026 comes from daily-results.js.
 North Carolina includes DoubleDraw promo draws.
