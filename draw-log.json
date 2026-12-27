@@ -31348,6 +31348,16 @@
 "status": "verified",
 "updated": "2026-12-26 07:38 CT"
 },
+"2026-12-26|Arizona|Pick 3|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "471",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
 "2026-12-26|Arizona|Pick 3|Midday": {
 "added": "2026-12-26 16:10 CT",
 "history": [],
@@ -31357,6 +31367,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
+},
+"2026-12-26|Arizona|Pick 4|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "0659",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
 },
 "2026-12-26|Arizona|Pick 4|Midday": {
 "added": "2026-12-26 16:10 CT",
@@ -31408,6 +31428,26 @@
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
 },
+"2026-12-26|Atlantic Canada|Pick 4|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "7706",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
+"2026-12-26|California|Pick 3|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "885",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
 "2026-12-26|California|Pick 3|Midday": {
 "added": "2026-12-26 16:10 CT",
 "history": [],
@@ -31417,6 +31457,26 @@
 ],
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
+},
+"2026-12-26|California|Pick 4|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "1383",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
+"2026-12-26|Colorado|Pick 3|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "144",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
 },
 "2026-12-26|Colorado|Pick 3|Midday": {
 "added": "2026-12-26 16:10 CT",
@@ -31428,6 +31488,16 @@
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
 },
+"2026-12-26|Connecticut|Pick 3|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "726",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
 "2026-12-26|Connecticut|Pick 3|Midday": {
 "added": "2026-12-26 16:10 CT",
 "history": [],
@@ -31437,6 +31507,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
+},
+"2026-12-26|Connecticut|Pick 4|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "6013",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
 },
 "2026-12-26|Connecticut|Pick 4|Midday": {
 "added": "2026-12-26 16:10 CT",
@@ -31508,6 +31588,16 @@
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
 },
+"2026-12-26|Florida|Pick 3|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "669",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
 "2026-12-26|Florida|Pick 3|Midday": {
 "added": "2026-12-26 16:10 CT",
 "history": [],
@@ -31518,6 +31608,16 @@
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
 },
+"2026-12-26|Florida|Pick 4|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "1237",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
 "2026-12-26|Florida|Pick 4|Midday": {
 "added": "2026-12-26 16:10 CT",
 "history": [],
@@ -31527,6 +31627,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
+},
+"2026-12-26|Florida|Pick 5|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "33682",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
 },
 "2026-12-26|Florida|Pick 5|Midday": {
 "added": "2026-12-26 16:10 CT",
@@ -31558,6 +31668,16 @@
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
 },
+"2026-12-26|Georgia|Pick 3|Night": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "879",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
 "2026-12-26|Georgia|Pick 4|Evening": {
 "added": "2026-12-26 20:04 CT",
 "history": [],
@@ -31577,6 +31697,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
+},
+"2026-12-26|Georgia|Pick 4|Night": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "3387",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
 },
 "2026-12-26|Georgia|Pick 5|Evening": {
 "added": "2026-12-26 20:04 CT",
@@ -31598,6 +31728,26 @@
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
 },
+"2026-12-26|Germany|Pick 5|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "25328",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
+"2026-12-26|Idaho|Pick 3|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "087",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
 "2026-12-26|Idaho|Pick 3|Midday": {
 "added": "2026-12-26 16:10 CT",
 "history": [],
@@ -31607,6 +31757,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
+},
+"2026-12-26|Idaho|Pick 4|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "4239",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
 },
 "2026-12-26|Idaho|Pick 4|Midday": {
 "added": "2026-12-26 16:10 CT",
@@ -31618,6 +31778,16 @@
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
 },
+"2026-12-26|Illinois|Pick 3|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "971",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
 "2026-12-26|Illinois|Pick 3|Midday": {
 "added": "2026-12-26 16:10 CT",
 "history": [],
@@ -31627,6 +31797,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
+},
+"2026-12-26|Illinois|Pick 4|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "9783",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
 },
 "2026-12-26|Illinois|Pick 4|Midday": {
 "added": "2026-12-26 16:10 CT",
@@ -31638,6 +31818,16 @@
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
 },
+"2026-12-26|Indiana|Pick 3|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "073",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
 "2026-12-26|Indiana|Pick 3|Midday": {
 "added": "2026-12-26 16:10 CT",
 "history": [],
@@ -31647,6 +31837,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
+},
+"2026-12-26|Indiana|Pick 4|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "4990",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
 },
 "2026-12-26|Indiana|Pick 4|Midday": {
 "added": "2026-12-26 16:10 CT",
@@ -31658,6 +31858,16 @@
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
 },
+"2026-12-26|Iowa|Pick 3|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "016",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
 "2026-12-26|Iowa|Pick 3|Midday": {
 "added": "2026-12-26 16:10 CT",
 "history": [],
@@ -31667,6 +31877,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
+},
+"2026-12-26|Iowa|Pick 4|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "3853",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
 },
 "2026-12-26|Iowa|Pick 4|Midday": {
 "added": "2026-12-26 16:10 CT",
@@ -31678,6 +31898,16 @@
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
 },
+"2026-12-26|Kansas|Pick 3|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "949",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
 "2026-12-26|Kansas|Pick 3|Midday": {
 "added": "2026-12-26 16:10 CT",
 "history": [],
@@ -31687,6 +31917,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
+},
+"2026-12-26|Kentucky|Pick 3|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "984",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
 },
 "2026-12-26|Kentucky|Pick 3|Midday": {
 "added": "2026-12-26 16:10 CT",
@@ -31698,6 +31938,16 @@
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
 },
+"2026-12-26|Kentucky|Pick 4|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "3134",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
 "2026-12-26|Kentucky|Pick 4|Midday": {
 "added": "2026-12-26 16:10 CT",
 "history": [],
@@ -31707,6 +31957,36 @@
 ],
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
+},
+"2026-12-26|Louisiana|Pick 3|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "248",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
+"2026-12-26|Louisiana|Pick 4|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "5928",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
+"2026-12-26|Louisiana|Pick 5|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "34368",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
 },
 "2026-12-26|Maryland|Pick 3|Evening": {
 "added": "2026-12-26 20:04 CT",
@@ -31767,6 +32047,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
+},
+"2026-12-26|Massachusetts|Pick 4|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "0359",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
 },
 "2026-12-26|Massachusetts|Pick 4|Midday": {
 "added": "2026-12-26 16:10 CT",
@@ -31848,6 +32138,16 @@
 "status": "verified",
 "updated": "2026-12-26 20:04 CT"
 },
+"2026-12-26|Mississippi|Pick 3|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "165",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
 "2026-12-26|Mississippi|Pick 3|Midday": {
 "added": "2026-12-26 16:10 CT",
 "history": [],
@@ -31857,6 +32157,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
+},
+"2026-12-26|Mississippi|Pick 4|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "0421",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
 },
 "2026-12-26|Mississippi|Pick 4|Midday": {
 "added": "2026-12-26 16:10 CT",
@@ -31868,6 +32178,16 @@
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
 },
+"2026-12-26|Missouri|Pick 3|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "625",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
 "2026-12-26|Missouri|Pick 3|Midday": {
 "added": "2026-12-26 16:10 CT",
 "history": [],
@@ -31877,6 +32197,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
+},
+"2026-12-26|Missouri|Pick 4|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "4871",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
 },
 "2026-12-26|Missouri|Pick 4|Midday": {
 "added": "2026-12-26 16:10 CT",
@@ -31888,6 +32218,36 @@
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
 },
+"2026-12-26|Nebraska|Pick 3|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "558",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
+"2026-12-26|Nebraska|Pick 4|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "4117",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
+"2026-12-26|New Jersey|Pick 3|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "974",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
 "2026-12-26|New Jersey|Pick 3|Midday": {
 "added": "2026-12-26 16:10 CT",
 "history": [],
@@ -31897,6 +32257,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
+},
+"2026-12-26|New Jersey|Pick 4|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "5930",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
 },
 "2026-12-26|New Jersey|Pick 4|Midday": {
 "added": "2026-12-26 16:10 CT",
@@ -31908,6 +32278,16 @@
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
 },
+"2026-12-26|New Mexico|Pick 3|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "932",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
 "2026-12-26|New Mexico|Pick 3|Midday": {
 "added": "2026-12-26 16:10 CT",
 "history": [],
@@ -31917,6 +32297,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
+},
+"2026-12-26|New Mexico|Pick 4|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "0658",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
 },
 "2026-12-26|New Mexico|Pick 4|Midday": {
 "added": "2026-12-26 16:10 CT",
@@ -31928,6 +32318,16 @@
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
 },
+"2026-12-26|New York|Pick 3|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "093",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
 "2026-12-26|New York|Pick 3|Midday": {
 "added": "2026-12-26 16:10 CT",
 "history": [],
@@ -31937,6 +32337,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
+},
+"2026-12-26|New York|Pick 4|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "9185",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
 },
 "2026-12-26|New York|Pick 4|Midday": {
 "added": "2026-12-26 16:10 CT",
@@ -31948,6 +32358,16 @@
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
 },
+"2026-12-26|North Carolina|Pick 3|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "939",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
 "2026-12-26|North Carolina|Pick 3|Midday": {
 "added": "2026-12-26 16:10 CT",
 "history": [],
@@ -31957,6 +32377,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
+},
+"2026-12-26|North Carolina|Pick 4|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "3790",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
 },
 "2026-12-26|North Carolina|Pick 4|Midday": {
 "added": "2026-12-26 16:10 CT",
@@ -32028,6 +32458,26 @@
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
 },
+"2026-12-26|Oklahoma|Pick 3|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "781",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
+"2026-12-26|Ontario|Pick 3|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "990",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
 "2026-12-26|Ontario|Pick 3|Midday": {
 "added": "2026-12-26 16:10 CT",
 "history": [],
@@ -32038,6 +32488,16 @@
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
 },
+"2026-12-26|Ontario|Pick 4|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "3794",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
 "2026-12-26|Ontario|Pick 4|Midday": {
 "added": "2026-12-26 16:10 CT",
 "history": [],
@@ -32047,6 +32507,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
+},
+"2026-12-26|Oregon|Pick 4|10pm": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "5050",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
 },
 "2026-12-26|Oregon|Pick 4|1pm": {
 "added": "2026-12-26 16:10 CT",
@@ -32067,6 +32537,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-26 20:04 CT"
+},
+"2026-12-26|Oregon|Pick 4|7pm": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "7258",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
 },
 "2026-12-26|Pennsylvania|Pick 3|Evening": {
 "added": "2026-12-26 20:04 CT",
@@ -32167,6 +32647,26 @@
 ],
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
+},
+"2026-12-26|Qu\u00e9bec|Pick 3|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "661",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
+"2026-12-26|Qu\u00e9bec|Pick 4|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "4305",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
 },
 "2026-12-26|Rhode Island|Pick 4|Evening": {
 "added": "2026-12-26 20:04 CT",
@@ -32318,6 +32818,16 @@
 "status": "verified",
 "updated": "2026-12-26 10:50 CT"
 },
+"2026-12-26|Texas|Pick 3|Night": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "696",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
 "2026-12-26|Texas|Pick 4|Day": {
 "added": "2026-12-26 16:10 CT",
 "history": [],
@@ -32347,6 +32857,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-26 10:50 CT"
+},
+"2026-12-26|Texas|Pick 4|Night": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "7489",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
 },
 "2026-12-26|Tri State|Pick 3|Evening": {
 "added": "2026-12-26 20:04 CT",
@@ -32388,6 +32908,16 @@
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
 },
+"2026-12-26|Virginia|Pick 3|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "282",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
 "2026-12-26|Virginia|Pick 3|Midday": {
 "added": "2026-12-26 16:10 CT",
 "history": [],
@@ -32398,6 +32928,16 @@
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
 },
+"2026-12-26|Virginia|Pick 4|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "9626",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
 "2026-12-26|Virginia|Pick 4|Midday": {
 "added": "2026-12-26 16:10 CT",
 "history": [],
@@ -32407,6 +32947,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
+},
+"2026-12-26|Virginia|Pick 5|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "40758",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
 },
 "2026-12-26|Virginia|Pick 5|Midday": {
 "added": "2026-12-26 16:10 CT",
@@ -32438,6 +32988,16 @@
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
 },
+"2026-12-26|Washington, D.C.|Pick 3|Night": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "757",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
 "2026-12-26|Washington, D.C.|Pick 4|Evening": {
 "added": "2026-12-26 20:04 CT",
 "history": [],
@@ -32457,6 +33017,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
+},
+"2026-12-26|Washington, D.C.|Pick 4|Night": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "7380",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
 },
 "2026-12-26|Washington, D.C.|Pick 5|Evening": {
 "added": "2026-12-26 20:04 CT",
@@ -32478,6 +33048,16 @@
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
 },
+"2026-12-26|Washington|Pick 3|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "567",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
 "2026-12-26|West Virginia|Pick 3|Evening": {
 "added": "2026-12-26 20:04 CT",
 "history": [],
@@ -32498,6 +33078,36 @@
 "status": "verified",
 "updated": "2026-12-26 20:04 CT"
 },
+"2026-12-26|Western Canada|Pick 3|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "850",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
+"2026-12-26|Western Canada|Pick 4|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "3090",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
+"2026-12-26|Wisconsin|Pick 3|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "577",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
+},
 "2026-12-26|Wisconsin|Pick 3|Midday": {
 "added": "2026-12-26 16:10 CT",
 "history": [],
@@ -32507,6 +33117,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-26 16:10 CT"
+},
+"2026-12-26|Wisconsin|Pick 4|Evening": {
+"added": "2026-12-27 07:03 CT",
+"history": [],
+"number": "0063",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-27 07:03 CT"
 },
 "2026-12-26|Wisconsin|Pick 4|Midday": {
 "added": "2026-12-26 16:10 CT",
