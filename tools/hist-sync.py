@@ -1,5 +1,6 @@
 import json,re,datetime as dt,sys
-R='/home/claude/numberstate-results/'
+import os
+R=os.path.join(os.path.dirname(os.path.abspath(__file__)),'..')+'/'
 H=json.load(open(sys.argv[1]))
 ORD=['Earlybird','Morning','1pm','Day','Midday','Drivetime','4pm','Afternoon','Evening','7pm','Night','10pm','Late']
 def okey(dr):
@@ -14,6 +15,11 @@ for f in ['daily-results.js','island-results.js']:
     g=re.search(r'(\d)',p[2]); 
     if not g: continue
     rows.setdefault((p[1],g.group(1)),{}).setdefault(p[0],{})[p[3]]=p[4]
+try:
+  _p=open(R+'p5-results.js').read();_P=json.loads(_p.split('window.P5_ALL=')[1].rstrip().rstrip(';'))
+  for _st,_L in _P.items():
+    for _d,_dr,_n in _L: rows.setdefault((_st,'5'),{}).setdefault(_d,{})[_dr]=_n
+except Exception as e: print('p5 skip',e)
 E0=dt.date(1970,1,1);rep=[];add=0
 for (st,g),days in rows.items():
   if st not in H or g not in H[st]['g']: continue
