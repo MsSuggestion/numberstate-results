@@ -5,7 +5,8 @@ duplicated; a slot whose number differs is reported, not overwritten (fix it in 
 usage: ttd-sync.py <ttd-draws.js in> <ttd-draws.js out> [from-date]"""
 import json, re, sys
 from collections import Counter, defaultdict
-R = '/home/claude/numberstate-results/'
+import os
+R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..') + '/'
 src, dst = sys.argv[1], sys.argv[2]
 since = sys.argv[3] if len(sys.argv) > 3 else None
 t = open(src).read()
