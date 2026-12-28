@@ -179,9 +179,37 @@ if _keep and os.path.exists(_keep):
         if _o.get('date') == TODAY and any(x[1] is None for x in (_o['pairs'].get('didnt', []) + _o['pairs'].get('overdue', []))):
             _mbpairs = _o['pairs']; print('kept owner pairs')
     except Exception as e: print('keep failed', e)
+# Per-state blocks (Dec 28 owner: "every board needs to be under its state")
+BYS = defaultdict(lambda: dict(hits=[], came=[], setoff=[]))
+for r in yrows:
+    n = r['n']; t = None
+    if r['g'] == '3' and tripinfo(n) == 3: t = 'Pick 3 triple'
+    elif r['g'] == '4' and tripinfo(n) == 4: t = 'quad'
+    elif r['g'] == '4' and tripinfo(n) == 3: t = 'Pick 4 trip'
+    elif r['g'] == '4' and sorted(Counter(n).values()) == [2, 2]: t = 'double-double'
+    if t: BYS[r['s']]['came'].append(f"<b>{n}</b> {r['dr']} · {t}")
+for h in hits:
+    m = re.match(r'<b>(\d+)</b> (.+?) (\S+) · (.*)$', h)
+for r in yrows:
+    pass
+_hs = []
+if prevexp:
+    for r in yrows:
+        x = best_src.get((r['s'], bx(r['n'])))
+        if x and x['c'] in CLS and len(x['n']) == len(r['n']):
+            line = f"<b>{r['n']}</b> {r['dr']} · came for {x['n']} ({CLS[x['c']]} on watch, {len(x['src'])} source{'s' if len(x['src']) > 1 else ''})"
+            if line not in BYS[r['s']]['hits']: BYS[r['s']]['hits'].append(line)
+_seen = set()
+for x in sorted([x for x in X['states'] + X.get('islands', []) if x['c'] in ('A', 'B', 'C', 'Q') and x.get('last', {}).get('d') == LAST and len(x['src']) >= 4],
+                key=lambda x: (-(x['due'] or 0), -len(x['src']))):
+    k = (x['state'], x['n'])
+    if k in _seen or len(BYS[x['state']]['setoff']) >= 4: continue
+    _seen.add(k)
+    BYS[x['state']]['setoff'].append(f"<b>{x['n']}</b> (mirror {mir(x['n'])}) · {len(x['src'])} sources" + (f" · gone {x['due']:.1f}x its usual gap {fl(x['due'])}" if x['due'] and x['due'] >= 1.3 else ''))
 NS_MB = dict(date=TODAY, label=lab(TODAY), last=LAST, lastLabel=labl(LAST), dd=dict(math=DDMATH, digit=DD, mirror=DM),
              hits=hits, came=[c for _, c in came][:14], setoff=solines, pairs=_mbpairs,
              checks=notes[:5], lines=notes[5],
+             bystate={k: v for k, v in BYS.items()},
              latest=sorted([[r['s'], r['dr'], r['d'], r['n']] for r in {r['s']: r for r in rows if r['g'] == '3' and r['s'] != 'Germany'}.values()], key=lambda x: x[0].lower()))
 open(os.path.join(OUT, 'mb-data.js'), 'w').write('window.NS_MB=' + json.dumps(NS_MB, ensure_ascii=False) + ';\n')
 
