@@ -10,3 +10,6 @@
    - NumberState: mb-data.js, mdl-data.js, pairs-today.js, hist/history.json
    - Trip Watch and Tic Tap Due: mb-data.js
    Never change any other file. Numbers and states only, no book names.
+
+# Data fix Dec 28, 2026
+Iowa Pick 3 and Pick 4 history from 2017-07-01 to 2022-09-30 (1,918 days) was an exact copy of Indiana. Those Iowa days were removed from History Search data (tools/fix_iowa.py). Real Iowa numbers for those days are not in the records.
