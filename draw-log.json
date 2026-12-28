@@ -34727,5 +34727,25 @@
 ],
 "status": "verified",
 "updated": "2026-12-28 09:58 CT"
+},
+"2026-12-28|Texas|Pick 3|Morning": {
+"added": "2026-12-28 11:04 CT",
+"history": [],
+"number": "019",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-28 11:04 CT"
+},
+"2026-12-28|Texas|Pick 4|Morning": {
+"added": "2026-12-28 11:04 CT",
+"history": [],
+"number": "8766",
+"sources": [
+"lotterypost.com"
+],
+"status": "verified",
+"updated": "2026-12-28 11:04 CT"
 }
 }
