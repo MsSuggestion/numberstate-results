@@ -34707,5 +34707,25 @@
 ],
 "status": "verified",
 "updated": "2026-12-27 16:12 CT"
+},
+"2026-12-28|Tennessee|Pick 3|Morning": {
+"added": "2026-12-28 09:58 CT",
+"history": [],
+"number": "207",
+"sources": [
+"owner"
+],
+"status": "verified",
+"updated": "2026-12-28 09:58 CT"
+},
+"2026-12-28|Tennessee|Pick 4|Morning": {
+"added": "2026-12-28 09:58 CT",
+"history": [],
+"number": "0443",
+"sources": [
+"owner"
+],
+"status": "verified",
+"updated": "2026-12-28 09:58 CT"
 }
 }
