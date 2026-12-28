@@ -1,0 +1,5 @@
+{"made":"2026-12-28","note":"Owner test: 'history repeats' - board most like Dec 27 was Jun 22 2022 (5 matches, 2 exact); next-day numbers watched in the same states for 7 days (Dec 28 - Jan 3). Score any-order hits vs chance.",
+ "from":"2022-06-23",
+ "watch":{"California":{"3":["480","910"],"4":["1512"]},"Georgia":{"3":["534","008","928"],"4":["7761","3995","3681"]},"Indiana":{"3":["098","099"],"4":["9645","3148"]},"Ohio":{"3":["640","762"],"4":["3624","9246"]},"Tennessee":{"3":["647","028","869"],"4":["0291","5997","4814"]}},
+ "also_2012":{"from":"2012-05-08","watch":{"Idaho":{"3":["562","498"]},"Missouri":{"3":["272","552"],"4":["1372","2173"]},"North Carolina":{"3":["000","835"],"4":["5235","2904"]}}},
+ "until":"2027-01-03"}
