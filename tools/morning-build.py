@@ -170,8 +170,17 @@ for x in sorted(setoff, key=lambda x: (-(x['due'] or 0), -len(x['src']))):
     seen.add(k); so.append(x)
 fl = lambda d: '' if not d else '🔥🔥🔥🔥🔥' if d >= 3 else '🔥🔥🔥🔥' if d >= 2.5 else '🔥🔥🔥' if d >= 2 else '🔥🔥' if d >= 1.5 else '🔥' if d >= 1.3 else ''
 solines = [f"<b>{x['n']}</b> (mirror {mir(x['n'])}) {nm(x['state'])} · {len(x['src'])} sources" + (f" · gone {x['due']:.1f}x its usual gap {fl(x['due'])}" if x['due'] and x['due'] >= 1.3 else '') for x in so[:12]]
+# Owner's own pairs (Dec 28): if KEEP_MB points at the live mb-data.js for today and its pairs carry no draw counts, keep them.
+_keep = os.environ.get('KEEP_MB')
+_mbpairs = dict(didnt=didnt_rows[:6], overdue=over_rows, close=[[p, pg[p]] for p in close], once=once, twice=twice, top=top)
+if _keep and os.path.exists(_keep):
+    try:
+        _s = open(_keep, encoding='utf-8').read(); _o = json.loads(_s[_s.index('=') + 1:_s.rindex(';')])
+        if _o.get('date') == TODAY and any(x[1] is None for x in (_o['pairs'].get('didnt', []) + _o['pairs'].get('overdue', []))):
+            _mbpairs = _o['pairs']; print('kept owner pairs')
+    except Exception as e: print('keep failed', e)
 NS_MB = dict(date=TODAY, label=lab(TODAY), last=LAST, lastLabel=labl(LAST), dd=dict(math=DDMATH, digit=DD, mirror=DM),
-             hits=hits, came=[c for _, c in came][:14], setoff=solines, pairs=dict(didnt=didnt_rows[:6], overdue=over_rows, close=[[p, pg[p]] for p in close], once=once, twice=twice, top=top),
+             hits=hits, came=[c for _, c in came][:14], setoff=solines, pairs=_mbpairs,
              checks=notes[:5], lines=notes[5],
              latest=sorted([[r['s'], r['dr'], r['d'], r['n']] for r in {r['s']: r for r in rows if r['g'] == '3' and r['s'] != 'Germany'}.values()], key=lambda x: x[0].lower()))
 open(os.path.join(OUT, 'mb-data.js'), 'w').write('window.NS_MB=' + json.dumps(NS_MB, ensure_ascii=False) + ';\n')
