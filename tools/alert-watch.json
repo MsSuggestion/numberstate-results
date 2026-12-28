@@ -1,0 +1,13 @@
+{
+ "note": "Owner's alert list (Dec 28, 2026). Pick 4, any order (box). Star states = where the app has the most sources and it has been gone longest.",
+ "game": "Pick 4",
+ "from": "2026-12-28",
+ "until": "2027-01-10",
+ "watch": [
+  {"box": "3555", "mirror": "8000", "star": ["Indiana", "Pennsylvania", "Georgia", "Washington, D.C."]},
+  {"box": "4446", "mirror": "9991", "star": ["Iowa", "Tennessee", "Pennsylvania", "Arizona"]},
+  {"box": "3339", "mirror": "8884", "star": ["Texas", "Tri State", "Kentucky"]},
+  {"box": "0099", "mirror": "5544", "star": ["Tennessee", "Idaho", "Oregon"]},
+  {"box": "1188", "mirror": "6633", "star": []}
+ ]
+}
