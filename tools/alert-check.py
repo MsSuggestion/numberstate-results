@@ -8,13 +8,16 @@ box=lambda n:''.join(sorted(n))
 B={}
 for w in W['watch']:
   B[box(w['box'])]=(w,'box');B[box(w['mirror'])]=(w,'mirror')
+S=set((W.get('straights') or {}).get('list') or [])
 log=os.path.join(H,'alert-log.txt');seen=set(open(log).read().split('\n')) if os.path.exists(log) else set()
 new=[]
 for f in ('daily-results.js','island-results.js'):
   for l in open(os.path.join(R,f),encoding='utf8'):
     p=l.strip().split('|')
     if len(p)!=5 or p[2]!=W['game'] or not (W['from']<=p[0]<=W['until']) or len(p[4])!=4: continue
-    k=box(p[4])
+    k=box(p[4]);key='|'.join(p)
+    if p[4] in S and key not in seen:
+      new.append(key);seen.add(key);print(f"HIT {p[0]} {p[1]} {p[3]} {p[4]} = EXACT straight from the Sum 18 sheet");continue
     if k in B:
       w,kind=B[k];key='|'.join(p)
       if key in seen: continue
