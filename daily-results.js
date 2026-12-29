@@ -1,6 +1,6 @@
 
 
-const DATA_VERSION='2026-12-28.1605';
+const DATA_VERSION='2026-12-28.2112';
 
 
 
@@ -12970,6 +12970,33 @@ const DAILY_RESULTS = `
 2026-12-28|Puerto Rico|Pick 4|Midday|2809
 2026-12-28|Virginia|Pick 3|Midday|833
 2026-12-28|Virginia|Pick 4|Midday|8838
+2026-12-28|California|Pick 3|Evening|490
+2026-12-28|California|Pick 3|Midday|492
+2026-12-28|California|Pick 4|Evening|2506
+2026-12-28|Texas|Pick 3|Evening|110
+2026-12-28|Texas|Pick 4|Evening|9954
+2026-12-28|Ohio|Pick 3|Evening|890
+2026-12-28|Ohio|Pick 4|Evening|3588
+2026-12-28|Ohio|Pick 5|Evening|99915
+2026-12-28|Massachusetts|Pick 4|Evening|4993
+2026-12-28|Maryland|Pick 3|Evening|153
+2026-12-28|Maryland|Pick 4|Evening|5838
+2026-12-28|Pennsylvania|Pick 3|Evening|171
+2026-12-28|Pennsylvania|Pick 4|Evening|9690
+2026-12-28|Pennsylvania|Pick 5|Evening|88320
+2026-12-28|Delaware|Pick 3|Evening|940
+2026-12-28|Delaware|Pick 4|Evening|6129
+2026-12-28|Michigan|Pick 3|Evening|562
+2026-12-28|Michigan|Pick 4|Evening|1448
+2026-12-28|Georgia|Pick 3|Evening|437
+2026-12-28|Georgia|Pick 4|Evening|5055
+2026-12-28|Georgia|Pick 5|Evening|72720
+2026-12-28|South Carolina|Pick 3|Evening|697
+2026-12-28|South Carolina|Pick 4|Evening|0313
+2026-12-28|Washington, D.C.|Pick 3|Evening|862
+2026-12-28|Washington, D.C.|Pick 4|Evening|0913
+2026-12-28|Tennessee|Pick 3|Evening|597
+2026-12-28|Tennessee|Pick 4|Evening|7149
 `.trim().split('\n').map(line=>{
   const [date,state,game,draw,number]=line.split('|');
   return {date,state,game,draw,number,source:'User-supplied results board'};
