@@ -13076,6 +13076,8 @@ const DAILY_RESULTS = `
 2026-12-19|Iowa|Pick 3|Evening|971
 2026-12-22|Iowa|Pick 3|Evening|208
 2026-12-21|Georgia|Pick 5|Evening|68627
+2026-12-20|Iowa|Pick 3|Evening|418
+2026-12-21|Iowa|Pick 3|Evening|663
 `.trim().split('\n').map(line=>{
   const [date,state,game,draw,number]=line.split('|');
   return {date,state,game,draw,number,source:'User-supplied results board'};

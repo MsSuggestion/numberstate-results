@@ -21233,6 +21233,17 @@
 "status": "verified",
 "updated": "2026-12-20 14:11 CT"
 },
+"2026-12-20|Iowa|Pick 3|Evening": {
+"added": "2026-12-29 09:03 CT",
+"history": [],
+"number": "418",
+"sources": [
+"lottery.net",
+"history feed"
+],
+"status": "verified",
+"updated": "2026-12-29 09:03 CT"
+},
 "2026-12-20|Iowa|Pick 3|Midday": {
 "added": "2026-12-20 18:35 CT",
 "history": [],
@@ -22914,6 +22925,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-21 15:50 CT"
+},
+"2026-12-21|Iowa|Pick 3|Evening": {
+"added": "2026-12-29 09:03 CT",
+"history": [],
+"number": "663",
+"sources": [
+"history feed"
+],
+"status": "verified",
+"updated": "2026-12-29 09:03 CT"
 },
 "2026-12-21|Iowa|Pick 3|Midday": {
 "added": "2026-12-21 15:50 CT",
