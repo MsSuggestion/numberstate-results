@@ -1,3 +1,7 @@
 2026-12-28|Illinois|Pick 4|Midday|3825
 2026-12-28|Florida|Pick 4|Midday|7461
 2026-12-28|Delaware|Pick 4|Evening|6129
+2026-12-28|Mississippi|Pick 4|Evening|3276
+2026-12-28|Oregon|Pick 4|7pm|2565
+2026-12-28|Caribbean Multi-Island|Pick 4|Evening 2|1548
+2026-12-28|Dominica|Pick 4|Evening 1|3852
