@@ -17328,6 +17328,17 @@
 "status": "verified",
 "updated": "2026-12-18 15:15 CT"
 },
+"2026-12-18|Iowa|Pick 3|Evening": {
+"added": "2026-12-29 09:02 CT",
+"history": [],
+"number": "584",
+"sources": [
+"lottery.net",
+"neighbours match"
+],
+"status": "verified",
+"updated": "2026-12-29 09:02 CT"
+},
 "2026-12-18|Iowa|Pick 3|Midday": {
 "added": "2026-12-19 07:40 CT",
 "history": [],
@@ -17338,6 +17349,17 @@
 ],
 "status": "verified",
 "updated": "2026-12-19 07:40 CT"
+},
+"2026-12-18|Iowa|Pick 4|Evening": {
+"added": "2026-12-29 09:02 CT",
+"history": [],
+"number": "6715",
+"sources": [
+"lottery.net",
+"neighbours match"
+],
+"status": "verified",
+"updated": "2026-12-29 09:02 CT"
 },
 "2026-12-18|Iowa|Pick 4|Midday": {
 "added": "2026-12-19 07:40 CT",
@@ -19275,6 +19297,17 @@
 "status": "verified",
 "updated": "2026-12-19 12:40 CT"
 },
+"2026-12-19|Iowa|Pick 3|Evening": {
+"added": "2026-12-29 09:02 CT",
+"history": [],
+"number": "971",
+"sources": [
+"lottery.net",
+"neighbours match"
+],
+"status": "verified",
+"updated": "2026-12-29 09:02 CT"
+},
 "2026-12-19|Iowa|Pick 3|Midday": {
 "added": "2026-12-19 16:25 CT",
 "history": [],
@@ -19285,6 +19318,17 @@
 ],
 "status": "verified",
 "updated": "2026-12-19 16:25 CT"
+},
+"2026-12-19|Iowa|Pick 4|Evening": {
+"added": "2026-12-29 09:02 CT",
+"history": [],
+"number": "5030",
+"sources": [
+"lottery.net",
+"neighbours match"
+],
+"status": "verified",
+"updated": "2026-12-29 09:02 CT"
 },
 "2026-12-19|Iowa|Pick 4|Midday": {
 "added": "2026-12-19 16:25 CT",
@@ -20573,6 +20617,28 @@
 "status": "verified",
 "updated": "2026-12-20 04:01 CT"
 },
+"2026-12-19|West Virginia|Pick 3|Evening": {
+"added": "2026-12-29 09:02 CT",
+"history": [],
+"number": "427",
+"sources": [
+"lotteryvalley",
+"neighbours match"
+],
+"status": "verified",
+"updated": "2026-12-29 09:02 CT"
+},
+"2026-12-19|West Virginia|Pick 4|Evening": {
+"added": "2026-12-29 09:02 CT",
+"history": [],
+"number": "9292",
+"sources": [
+"lotteryvalley",
+"neighbours match"
+],
+"status": "verified",
+"updated": "2026-12-29 09:02 CT"
+},
 "2026-12-19|Western Canada|Pick 3|Evening": {
 "added": "2026-12-20 04:01 CT",
 "history": [],
@@ -21177,6 +21243,17 @@
 ],
 "status": "verified",
 "updated": "2026-12-20 18:35 CT"
+},
+"2026-12-20|Iowa|Pick 4|Evening": {
+"added": "2026-12-29 09:02 CT",
+"history": [],
+"number": "5543",
+"sources": [
+"lottery.net",
+"neighbours match"
+],
+"status": "verified",
+"updated": "2026-12-29 09:02 CT"
 },
 "2026-12-20|Iowa|Pick 4|Midday": {
 "added": "2026-12-20 18:35 CT",
@@ -22837,6 +22914,17 @@
 "status": "verified",
 "updated": "2026-12-21 15:50 CT"
 },
+"2026-12-21|Iowa|Pick 4|Evening": {
+"added": "2026-12-29 09:02 CT",
+"history": [],
+"number": "0166",
+"sources": [
+"lottery.net",
+"neighbours match"
+],
+"status": "verified",
+"updated": "2026-12-29 09:02 CT"
+},
 "2026-12-21|Iowa|Pick 4|Midday": {
 "added": "2026-12-21 15:50 CT",
 "history": [],
@@ -23384,6 +23472,17 @@
 "status": "verified",
 "updated": "2026-12-21 15:50 CT"
 },
+"2026-12-21|Ohio|Pick 5|Evening": {
+"added": "2026-12-29 09:02 CT",
+"history": [],
+"number": "11484",
+"sources": [
+"lottery.net",
+"neighbours match"
+],
+"status": "verified",
+"updated": "2026-12-29 09:02 CT"
+},
 "2026-12-21|Ohio|Pick 5|Midday": {
 "added": "2026-12-21 15:50 CT",
 "history": [],
@@ -23531,6 +23630,17 @@
 ],
 "status": "verified",
 "updated": "2026-12-21 15:50 CT"
+},
+"2026-12-21|Pennsylvania|Pick 5|Evening": {
+"added": "2026-12-29 09:02 CT",
+"history": [],
+"number": "54270",
+"sources": [
+"lottery.net",
+"neighbours match"
+],
+"status": "verified",
+"updated": "2026-12-29 09:02 CT"
 },
 "2026-12-21|Pennsylvania|Pick 5|Midday": {
 "added": "2026-12-21 15:50 CT",
@@ -24641,6 +24751,17 @@
 "status": "verified",
 "updated": "2026-12-22 14:24 CT"
 },
+"2026-12-22|Iowa|Pick 3|Evening": {
+"added": "2026-12-29 09:02 CT",
+"history": [],
+"number": "208",
+"sources": [
+"lottery.net",
+"neighbours match"
+],
+"status": "verified",
+"updated": "2026-12-29 09:02 CT"
+},
 "2026-12-22|Iowa|Pick 3|Midday": {
 "added": "2026-12-22 15:34 CT",
 "history": [],
@@ -24651,6 +24772,17 @@
 ],
 "status": "verified",
 "updated": "2026-12-22 15:34 CT"
+},
+"2026-12-22|Iowa|Pick 4|Evening": {
+"added": "2026-12-29 09:02 CT",
+"history": [],
+"number": "3080",
+"sources": [
+"lottery.net",
+"neighbours match"
+],
+"status": "verified",
+"updated": "2026-12-29 09:02 CT"
 },
 "2026-12-22|Iowa|Pick 4|Midday": {
 "added": "2026-12-22 15:34 CT",
