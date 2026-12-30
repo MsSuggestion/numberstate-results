@@ -18,4 +18,8 @@ jobs:
           git config user.name "NumberState bot"
           git config user.email "numberstateinfo@gmail.com"
           git add today-pairs.js
-          git diff --cached --quiet || (git commit -m "Today's pairs" && git push)
+          git diff --cached --quiet && exit 0
+          git commit -m "Today's pairs"
+          # another push can land a few seconds earlier: take it in and try again (up to 3 times)
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1
