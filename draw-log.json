@@ -38470,6 +38470,26 @@
 "status": "verified",
 "updated": "2026-12-29 15:12 CT"
 },
+"2026-12-30|Delaware|Pick 3|Midday": {
+"added": "2026-12-30 15:12 CT",
+"history": [],
+"number": "640",
+"sources": [
+"delottery.com"
+],
+"status": "verified",
+"updated": "2026-12-30 15:12 CT"
+},
+"2026-12-30|Delaware|Pick 4|Midday": {
+"added": "2026-12-30 15:12 CT",
+"history": [],
+"number": "2218",
+"sources": [
+"delottery.com"
+],
+"status": "verified",
+"updated": "2026-12-30 15:12 CT"
+},
 "2026-12-30|Delaware|Pick 5|Midday": {
 "added": "2026-12-30 15:08 CT",
 "history": [],
@@ -38520,6 +38540,27 @@
 "status": "verified",
 "updated": "2026-12-30 13:03 CT"
 },
+"2026-12-30|Maryland|Pick 3|Midday": {
+"added": "2026-12-30 15:12 CT",
+"history": [],
+"number": "079",
+"sources": [
+"lotterypost"
+],
+"status": "verified",
+"updated": "2026-12-30 15:12 CT"
+},
+"2026-12-30|Maryland|Pick 4|Midday": {
+"added": "2026-12-30 15:12 CT",
+"history": [],
+"number": "5747",
+"sources": [
+"lotterypost",
+"lottery.net"
+],
+"status": "verified",
+"updated": "2026-12-30 15:12 CT"
+},
 "2026-12-30|Maryland|Pick 5|Midday": {
 "added": "2026-12-30 15:08 CT",
 "history": [],
@@ -38569,6 +38610,27 @@
 ],
 "status": "verified",
 "updated": "2026-12-30 11:58 CT"
+},
+"2026-12-30|Pennsylvania|Pick 3|Midday": {
+"added": "2026-12-30 15:12 CT",
+"history": [],
+"number": "974",
+"sources": [
+"palottery.pa.gov",
+"lotterygeeks"
+],
+"status": "verified",
+"updated": "2026-12-30 15:12 CT"
+},
+"2026-12-30|Pennsylvania|Pick 4|Midday": {
+"added": "2026-12-30 15:12 CT",
+"history": [],
+"number": "6273",
+"sources": [
+"lotterygeeks"
+],
+"status": "verified",
+"updated": "2026-12-30 15:12 CT"
 },
 "2026-12-30|Pennsylvania|Pick 5|Midday": {
 "added": "2026-12-30 15:08 CT",
@@ -38640,6 +38702,26 @@
 "status": "verified",
 "updated": "2026-12-30 10:48 CT"
 },
+"2026-12-30|Virginia|Pick 3|Midday": {
+"added": "2026-12-30 15:12 CT",
+"history": [],
+"number": "597",
+"sources": [
+"valottery.com"
+],
+"status": "verified",
+"updated": "2026-12-30 15:12 CT"
+},
+"2026-12-30|Virginia|Pick 4|Midday": {
+"added": "2026-12-30 15:12 CT",
+"history": [],
+"number": "0743",
+"sources": [
+"valottery.com"
+],
+"status": "verified",
+"updated": "2026-12-30 15:12 CT"
+},
 "2026-12-30|Virginia|Pick 5|Midday": {
 "added": "2026-12-30 15:08 CT",
 "history": [],
@@ -38659,5 +38741,25 @@
 ],
 "status": "verified",
 "updated": "2026-12-30 15:08 CT"
+},
+"2026-12-30|Washington, D.C.|Pick 3|Midday": {
+"added": "2026-12-30 15:12 CT",
+"history": [],
+"number": "200",
+"sources": [
+"dclottery.com"
+],
+"status": "verified",
+"updated": "2026-12-30 15:12 CT"
+},
+"2026-12-30|Washington, D.C.|Pick 4|Midday": {
+"added": "2026-12-30 15:12 CT",
+"history": [],
+"number": "4881",
+"sources": [
+"dclottery.com"
+],
+"status": "verified",
+"updated": "2026-12-30 15:12 CT"
 }
 }
