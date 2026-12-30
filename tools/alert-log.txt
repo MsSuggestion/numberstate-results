@@ -11,3 +11,4 @@
 2026-12-29|Oregon|Pick 4|1pm|2097
 2026-12-29|Washington, D.C.|Pick 4|Night|5616
 2026-12-29|Connecticut|Pick 4|Evening|0747
+2026-12-30|Tennessee|Pick 4|Midday|2664
