@@ -38470,6 +38470,26 @@
 "status": "verified",
 "updated": "2026-12-29 15:12 CT"
 },
+"2026-12-30|Delaware|Pick 5|Midday": {
+"added": "2026-12-30 15:08 CT",
+"history": [],
+"number": "25201",
+"sources": [
+"owner"
+],
+"status": "verified",
+"updated": "2026-12-30 15:08 CT"
+},
+"2026-12-30|Florida|Pick 5|Midday": {
+"added": "2026-12-30 15:08 CT",
+"history": [],
+"number": "41014",
+"sources": [
+"owner"
+],
+"status": "verified",
+"updated": "2026-12-30 15:08 CT"
+},
 "2026-12-30|Georgia|Pick 3|Midday": {
 "added": "2026-12-30 13:24 CT",
 "history": [],
@@ -38500,6 +38520,26 @@
 "status": "verified",
 "updated": "2026-12-30 13:03 CT"
 },
+"2026-12-30|Maryland|Pick 5|Midday": {
+"added": "2026-12-30 15:08 CT",
+"history": [],
+"number": "14224",
+"sources": [
+"owner"
+],
+"status": "verified",
+"updated": "2026-12-30 15:08 CT"
+},
+"2026-12-30|Michigan|Pick 5|Midday": {
+"added": "2026-12-30 15:08 CT",
+"history": [],
+"number": "20630",
+"sources": [
+"owner"
+],
+"status": "verified",
+"updated": "2026-12-30 15:08 CT"
+},
 "2026-12-30|Ohio|Pick 3|Midday": {
 "added": "2026-12-30 14:11 CT",
 "history": [],
@@ -38529,6 +38569,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-30 11:58 CT"
+},
+"2026-12-30|Pennsylvania|Pick 5|Midday": {
+"added": "2026-12-30 15:08 CT",
+"history": [],
+"number": "04986",
+"sources": [
+"owner"
+],
+"status": "verified",
+"updated": "2026-12-30 15:08 CT"
 },
 "2026-12-30|Tennessee|Pick 3|Midday": {
 "added": "2026-12-30 14:12 CT",
@@ -38589,5 +38639,25 @@
 ],
 "status": "verified",
 "updated": "2026-12-30 10:48 CT"
+},
+"2026-12-30|Virginia|Pick 5|Midday": {
+"added": "2026-12-30 15:08 CT",
+"history": [],
+"number": "17770",
+"sources": [
+"owner"
+],
+"status": "verified",
+"updated": "2026-12-30 15:08 CT"
+},
+"2026-12-30|Washington D.C.|Pick 5|Midday": {
+"added": "2026-12-30 15:08 CT",
+"history": [],
+"number": "11129",
+"sources": [
+"owner"
+],
+"status": "verified",
+"updated": "2026-12-30 15:08 CT"
 }
 }
