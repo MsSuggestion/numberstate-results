@@ -9,3 +9,5 @@
 2026-12-29|Virginia|Pick 4|Midday|0198
 2026-12-29|Florida|Pick 4|Midday|0099
 2026-12-29|Oregon|Pick 4|1pm|2097
+2026-12-29|Washington, D.C.|Pick 4|Night|5616
+2026-12-29|Connecticut|Pick 4|Evening|0747
