@@ -7763,4 +7763,38 @@ window.ISLAND_RESULTS=`
 2026-12-29|Saint Vincent and the Grenadines|Pick 3|Midday 6|142
 2026-12-29|Saint Vincent and the Grenadines|Pick 4|Midday 2|2408
 2026-12-29|Trinidad and Tobago|Pick 4|Midday 2|2305
+2026-12-29|Caribbean Multi-Island|Pick 3|Evening 1|150
+2026-12-29|Caribbean Multi-Island|Pick 3|Evening 2|205
+2026-12-29|Caribbean Multi-Island|Pick 3|Evening 3|399
+2026-12-29|Caribbean Multi-Island|Pick 3|Evening 4|132
+2026-12-29|Caribbean Multi-Island|Pick 3|Evening 5|545
+2026-12-29|Caribbean Multi-Island|Pick 3|Evening 6|381
+2026-12-29|Caribbean Multi-Island|Pick 4|Evening 1|8485
+2026-12-29|Caribbean Multi-Island|Pick 4|Evening 2|5080
+2026-12-29|Caribbean Multi-Island|Pick 4|Evening 3|2463
+2026-12-29|Caribbean Multi-Island|Pick 4|Evening 4|4503
+2026-12-29|Caribbean Multi-Island|Pick 4|Evening 5|8394
+2026-12-29|Caribbean Multi-Island|Pick 4|Evening 6|3511
+2026-12-29|Dominica|Pick 3|Evening 1|956
+2026-12-29|Dominica|Pick 3|Evening 2|501
+2026-12-29|Dominica|Pick 4|Evening 1|7942
+2026-12-29|Grenada|Pick 3|Evening 1|255
+2026-12-29|Grenada|Pick 3|Evening 2|221
+2026-12-29|Grenada|Pick 4|Evening 1|0206
+2026-12-29|Grenada|Pick 4|Evening 2|0889
+2026-12-29|Guyana|Pick 3|Evening 1|319
+2026-12-29|Guyana|Pick 4|Evening 1|0930
+2026-12-29|Saint Lucia|Pick 3|Evening 1|086
+2026-12-29|Saint Lucia|Pick 3|Evening 2|885
+2026-12-29|Saint Lucia|Pick 4|Evening 1|2996
+2026-12-29|Saint Vincent and the Grenadines|Pick 3|Evening 1|302
+2026-12-29|Saint Vincent and the Grenadines|Pick 3|Evening 2|425
+2026-12-29|Saint Vincent and the Grenadines|Pick 3|Evening 3|815
+2026-12-29|Saint Vincent and the Grenadines|Pick 4|Evening 1|7390
+2026-12-29|Trinidad and Tobago|Pick 4|Evening 1|0914
+2026-12-29|Trinidad and Tobago|Pick 4|Evening 2|5413
+2026-12-29|Jamaica|Pick 3|Drivetime|727
+2026-12-29|Jamaica|Pick 3|Evening|200
+2026-12-29|Jamaica|Pick 4|Drivetime|6778
+2026-12-29|Jamaica|Pick 4|Evening|8395
 `;

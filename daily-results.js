@@ -1,6 +1,6 @@
 
 
-const DATA_VERSION='2026-12-30.0833';
+const DATA_VERSION='2026-12-30.0840';
 
 
 
@@ -13235,6 +13235,15 @@ const DAILY_RESULTS = `
 2026-12-29|Missouri|Pick 3|Evening|242
 2026-12-29|Missouri|Pick 4|Evening|9756
 2026-12-29|Oregon|Pick 4|10pm|7862
+2026-12-29|Puerto Rico|Pick 3|Evening|148
+2026-12-29|Puerto Rico|Pick 4|Evening|4096
+2026-12-29|Ontario|Pick 3|Evening|727
+2026-12-29|Ontario|Pick 4|Evening|5601
+2026-12-29|Québec|Pick 3|Evening|322
+2026-12-29|Québec|Pick 4|Evening|3281
+2026-12-29|Western Canada|Pick 3|Evening|182
+2026-12-29|Western Canada|Pick 4|Evening|2730
+2026-12-29|Atlantic Canada|Pick 4|Evening|6915
 `.trim().split('\n').map(line=>{
   const [date,state,game,draw,number]=line.split('|');
   return {date,state,game,draw,number,source:'User-supplied results board'};

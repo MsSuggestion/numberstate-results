@@ -36765,6 +36765,16 @@
 "status": "verified",
 "updated": "2026-12-29 14:08 CT"
 },
+"2026-12-29|Atlantic Canada|Pick 4|Evening": {
+"added": "2026-12-30 08:40 CT",
+"history": [],
+"number": "6915",
+"sources": [
+"lotterypost.com (owner screenshot)"
+],
+"status": "verified",
+"updated": "2026-12-30 08:40 CT"
+},
 "2026-12-29|California|Pick 3|Evening": {
 "added": "2026-12-29 21:14 CT",
 "history": [],
@@ -37785,6 +37795,16 @@
 "status": "verified",
 "updated": "2026-12-30 00:12 CT"
 },
+"2026-12-29|Ontario|Pick 3|Evening": {
+"added": "2026-12-30 08:40 CT",
+"history": [],
+"number": "727",
+"sources": [
+"lotterypost.com (owner screenshot)"
+],
+"status": "verified",
+"updated": "2026-12-30 08:40 CT"
+},
 "2026-12-29|Ontario|Pick 3|Midday": {
 "added": "2026-12-29 14:08 CT",
 "history": [],
@@ -37794,6 +37814,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-29 14:08 CT"
+},
+"2026-12-29|Ontario|Pick 4|Evening": {
+"added": "2026-12-30 08:40 CT",
+"history": [],
+"number": "5601",
+"sources": [
+"lotterypost.com (owner screenshot)"
+],
+"status": "verified",
+"updated": "2026-12-30 08:40 CT"
 },
 "2026-12-29|Ontario|Pick 4|Midday": {
 "added": "2026-12-29 14:08 CT",
@@ -37905,6 +37935,16 @@
 "status": "verified",
 "updated": "2026-12-29 15:12 CT"
 },
+"2026-12-29|Puerto Rico|Pick 3|Evening": {
+"added": "2026-12-30 08:40 CT",
+"history": [],
+"number": "148",
+"sources": [
+"lotterypost.com (owner screenshot)"
+],
+"status": "verified",
+"updated": "2026-12-30 08:40 CT"
+},
 "2026-12-29|Puerto Rico|Pick 3|Midday": {
 "added": "2026-12-29 14:08 CT",
 "history": [],
@@ -37915,6 +37955,16 @@
 "status": "verified",
 "updated": "2026-12-29 14:08 CT"
 },
+"2026-12-29|Puerto Rico|Pick 4|Evening": {
+"added": "2026-12-30 08:40 CT",
+"history": [],
+"number": "4096",
+"sources": [
+"lotterypost.com (owner screenshot)"
+],
+"status": "verified",
+"updated": "2026-12-30 08:40 CT"
+},
 "2026-12-29|Puerto Rico|Pick 4|Midday": {
 "added": "2026-12-29 14:08 CT",
 "history": [],
@@ -37924,6 +37974,26 @@
 ],
 "status": "verified",
 "updated": "2026-12-29 14:08 CT"
+},
+"2026-12-29|Qu\u00e9bec|Pick 3|Evening": {
+"added": "2026-12-30 08:40 CT",
+"history": [],
+"number": "322",
+"sources": [
+"lotterypost.com (owner screenshot)"
+],
+"status": "verified",
+"updated": "2026-12-30 08:40 CT"
+},
+"2026-12-29|Qu\u00e9bec|Pick 4|Evening": {
+"added": "2026-12-30 08:40 CT",
+"history": [],
+"number": "3281",
+"sources": [
+"lotterypost.com (owner screenshot)"
+],
+"status": "verified",
+"updated": "2026-12-30 08:40 CT"
 },
 "2026-12-29|Rhode Island|Pick 4|Evening": {
 "added": "2026-12-30 00:12 CT",
@@ -38339,6 +38409,26 @@
 ],
 "status": "verified",
 "updated": "2026-12-29 18:35 CT"
+},
+"2026-12-29|Western Canada|Pick 3|Evening": {
+"added": "2026-12-30 08:40 CT",
+"history": [],
+"number": "182",
+"sources": [
+"lotterypost.com (owner screenshot)"
+],
+"status": "verified",
+"updated": "2026-12-30 08:40 CT"
+},
+"2026-12-29|Western Canada|Pick 4|Evening": {
+"added": "2026-12-30 08:40 CT",
+"history": [],
+"number": "2730",
+"sources": [
+"lotterypost.com (owner screenshot)"
+],
+"status": "verified",
+"updated": "2026-12-30 08:40 CT"
 },
 "2026-12-29|Wisconsin|Pick 3|Evening": {
 "added": "2026-12-30 00:12 CT",
