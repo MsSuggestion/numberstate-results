@@ -38489,5 +38489,25 @@
 ],
 "status": "verified",
 "updated": "2026-12-30 09:33 CT"
+},
+"2026-12-30|Texas|Pick 3|Morning": {
+"added": "2026-12-30 10:48 CT",
+"history": [],
+"number": "801",
+"sources": [
+"owner"
+],
+"status": "verified",
+"updated": "2026-12-30 10:48 CT"
+},
+"2026-12-30|Texas|Pick 4|Morning": {
+"added": "2026-12-30 10:48 CT",
+"history": [],
+"number": "5971",
+"sources": [
+"owner"
+],
+"status": "verified",
+"updated": "2026-12-30 10:48 CT"
 }
 }
