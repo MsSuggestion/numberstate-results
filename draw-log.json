@@ -38530,6 +38530,16 @@
 "status": "verified",
 "updated": "2026-12-30 11:58 CT"
 },
+"2026-12-30|Tennessee|Pick 3|Midday": {
+"added": "2026-12-30 14:12 CT",
+"history": [],
+"number": "295",
+"sources": [
+"owner"
+],
+"status": "verified",
+"updated": "2026-12-30 14:12 CT"
+},
 "2026-12-30|Tennessee|Pick 3|Morning": {
 "added": "2026-12-30 10:05 CT",
 "history": [],
@@ -38539,6 +38549,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-30 10:05 CT"
+},
+"2026-12-30|Tennessee|Pick 4|Midday": {
+"added": "2026-12-30 14:12 CT",
+"history": [],
+"number": "2664",
+"sources": [
+"owner"
+],
+"status": "verified",
+"updated": "2026-12-30 14:12 CT"
 },
 "2026-12-30|Tennessee|Pick 4|Morning": {
 "added": "2026-12-30 09:33 CT",
