@@ -1,6 +1,6 @@
 
 
-const DATA_VERSION='2026-12-29.2114';
+const DATA_VERSION='2026-12-30.0012';
 
 
 
@@ -13184,6 +13184,48 @@ const DAILY_RESULTS = `
 2026-12-29|Washington, D.C.|Pick 4|Evening|6724
 2026-12-29|Tennessee|Pick 3|Evening|726
 2026-12-29|Tennessee|Pick 4|Evening|4521
+2026-12-29|New York|Pick 3|Evening|619
+2026-12-29|New York|Pick 4|Evening|4522
+2026-12-29|Texas|Pick 3|Night|908
+2026-12-29|Texas|Pick 4|Night|7692
+2026-12-29|Florida|Pick 3|Evening|942
+2026-12-29|Florida|Pick 4|Evening|9898
+2026-12-29|Virginia|Pick 3|Evening|393
+2026-12-29|Virginia|Pick 4|Evening|0015
+2026-12-29|Wisconsin|Pick 3|Evening|652
+2026-12-29|Wisconsin|Pick 4|Evening|7848
+2026-12-29|Washington|Pick 3|Evening|760
+2026-12-29|Georgia|Pick 3|Night|488
+2026-12-29|Georgia|Pick 4|Night|4019
+2026-12-29|Illinois|Pick 3|Evening|119
+2026-12-29|Illinois|Pick 4|Evening|4974
+2026-12-29|North Carolina|Pick 3|Evening|217
+2026-12-29|North Carolina|Pick 4|Evening|7339
+2026-12-29|New Jersey|Pick 3|Evening|441
+2026-12-29|New Jersey|Pick 4|Evening|0724
+2026-12-29|Arizona|Pick 3|Evening|189
+2026-12-29|Arizona|Pick 4|Evening|4160
+2026-12-29|Indiana|Pick 3|Evening|729
+2026-12-29|Indiana|Pick 4|Evening|5502
+2026-12-29|Oregon|Pick 4|7pm|3140
+2026-12-29|Minnesota|Pick 3|Evening|146
+2026-12-29|Kentucky|Pick 3|Evening|825
+2026-12-29|Kentucky|Pick 4|Evening|2809
+2026-12-29|Oklahoma|Pick 3|Evening|399
+2026-12-29|Iowa|Pick 3|Evening|138
+2026-12-29|Iowa|Pick 4|Evening|0018
+2026-12-29|Arkansas|Pick 3|Evening|625
+2026-12-29|Arkansas|Pick 4|Evening|7918
+2026-12-29|Kansas|Pick 3|Evening|465
+2026-12-29|Mississippi|Pick 3|Evening|408
+2026-12-29|Mississippi|Pick 4|Evening|8926
+2026-12-29|New Mexico|Pick 3|Evening|079
+2026-12-29|New Mexico|Pick 4|Evening|2822
+2026-12-29|Nebraska|Pick 3|Evening|411
+2026-12-29|Nebraska|Pick 4|Evening|5291
+2026-12-29|Rhode Island|Pick 4|Evening|6042
+2026-12-29|Washington, D.C.|Pick 3|Night|723
+2026-12-29|Washington, D.C.|Pick 4|Night|5616
 `.trim().split('\n').map(line=>{
   const [date,state,game,draw,number]=line.split('|');
   return {date,state,game,draw,number,source:'User-supplied results board'};
