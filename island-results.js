@@ -7797,4 +7797,44 @@ window.ISLAND_RESULTS=`
 2026-12-29|Jamaica|Pick 3|Evening|200
 2026-12-29|Jamaica|Pick 4|Drivetime|6778
 2026-12-29|Jamaica|Pick 4|Evening|8395
+2026-12-31|Caribbean Multi-Island|Pick 3|Midday 1|649
+2026-12-31|Caribbean Multi-Island|Pick 3|Midday 2|806
+2026-12-31|Caribbean Multi-Island|Pick 3|Midday 3|958
+2026-12-31|Caribbean Multi-Island|Pick 3|Midday 4|610
+2026-12-31|Caribbean Multi-Island|Pick 3|Midday 5|830
+2026-12-31|Caribbean Multi-Island|Pick 3|Midday 6|424
+2026-12-31|Caribbean Multi-Island|Pick 4|Midday 1|5289
+2026-12-31|Caribbean Multi-Island|Pick 4|Midday 2|0374
+2026-12-31|Caribbean Multi-Island|Pick 4|Midday 3|7510
+2026-12-31|Caribbean Multi-Island|Pick 4|Midday 4|1062
+2026-12-31|Caribbean Multi-Island|Pick 4|Midday 5|1978
+2026-12-31|Caribbean Multi-Island|Pick 4|Midday 6|1292
+2026-12-31|Dominica|Pick 3|Midday 1|027
+2026-12-31|Dominica|Pick 3|Midday 2|761
+2026-12-31|Dominica|Pick 3|Midday 3|401
+2026-12-31|Dominica|Pick 4|Midday 1|0103
+2026-12-31|Dominica|Pick 4|Midday 2|9565
+2026-12-31|Grenada|Pick 3|Midday 1|621
+2026-12-31|Grenada|Pick 3|Midday 2|276
+2026-12-31|Grenada|Pick 4|Midday 1|8066
+2026-12-31|Grenada|Pick 4|Midday 2|9334
+2026-12-31|Guyana|Pick 3|Midday 1|497
+2026-12-31|Guyana|Pick 4|Midday 1|0179
+2026-12-31|Saint Lucia|Pick 3|Midday 1|989
+2026-12-31|Saint Lucia|Pick 3|Midday 2|250
+2026-12-31|Saint Lucia|Pick 3|Midday 3|045
+2026-12-31|Saint Lucia|Pick 4|Midday 1|3561
+2026-12-31|Saint Lucia|Pick 4|Midday 2|1435
+2026-12-31|Saint Vincent and the Grenadines|Pick 3|Midday 1|351
+2026-12-31|Saint Vincent and the Grenadines|Pick 3|Midday 2|793
+2026-12-31|Saint Vincent and the Grenadines|Pick 3|Midday 3|787
+2026-12-31|Saint Vincent and the Grenadines|Pick 4|Midday 1|1532
+2026-12-31|Trinidad and Tobago|Pick 4|Midday 1|9760
+2026-12-31|Trinidad and Tobago|Pick 4|Midday 2|1515
+2026-12-31|Jamaica|Pick 3|Earlybird|245
+2026-12-31|Jamaica|Pick 3|Morning|811
+2026-12-31|Jamaica|Pick 3|Midday|728
+2026-12-31|Jamaica|Pick 4|Earlybird|3787
+2026-12-31|Jamaica|Pick 4|Morning|4809
+2026-12-31|Jamaica|Pick 4|Midday|3339
 `;
