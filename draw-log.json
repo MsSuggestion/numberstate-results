@@ -39100,6 +39100,16 @@
 "status": "verified",
 "updated": "2026-12-30 15:14 CT"
 },
+"2026-12-30|Texas|Pick 3|Evening": {
+"added": "2026-12-30 18:43 CT",
+"history": [],
+"number": "734",
+"sources": [
+"owner message"
+],
+"status": "verified",
+"updated": "2026-12-30 18:43 CT"
+},
 "2026-12-30|Texas|Pick 3|Morning": {
 "added": "2026-12-30 10:48 CT",
 "history": [],
@@ -39119,6 +39129,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-30 15:14 CT"
+},
+"2026-12-30|Texas|Pick 4|Evening": {
+"added": "2026-12-30 18:43 CT",
+"history": [],
+"number": "6092",
+"sources": [
+"owner message"
+],
+"status": "verified",
+"updated": "2026-12-30 18:43 CT"
 },
 "2026-12-30|Texas|Pick 4|Morning": {
 "added": "2026-12-30 10:48 CT",
