@@ -38470,6 +38470,16 @@
 "status": "verified",
 "updated": "2026-12-29 15:12 CT"
 },
+"2026-12-30|Arizona|Pick 3|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "592",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
+},
 "2026-12-30|Arizona|Pick 3|Midday": {
 "added": "2026-12-30 15:14 CT",
 "history": [],
@@ -38479,6 +38489,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-30 15:14 CT"
+},
+"2026-12-30|Arizona|Pick 4|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "7690",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
 },
 "2026-12-30|Arizona|Pick 4|Midday": {
 "added": "2026-12-30 15:14 CT",
@@ -38490,6 +38510,16 @@
 "status": "verified",
 "updated": "2026-12-30 15:14 CT"
 },
+"2026-12-30|Arkansas|Pick 3|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "599",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
+},
 "2026-12-30|Arkansas|Pick 3|Midday": {
 "added": "2026-12-30 15:14 CT",
 "history": [],
@@ -38499,6 +38529,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-30 15:14 CT"
+},
+"2026-12-30|Arkansas|Pick 4|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "5232",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
 },
 "2026-12-30|Arkansas|Pick 4|Midday": {
 "added": "2026-12-30 15:14 CT",
@@ -38541,6 +38581,16 @@
 "status": "verified",
 "updated": "2026-12-30 21:12 CT"
 },
+"2026-12-30|Colorado|Pick 3|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "718",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
+},
 "2026-12-30|Colorado|Pick 3|Midday": {
 "added": "2026-12-30 15:14 CT",
 "history": [],
@@ -38550,6 +38600,26 @@
 ],
 "status": "verified",
 "updated": "2026-12-30 15:14 CT"
+},
+"2026-12-30|Connecticut|Pick 3|Midday": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "890",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
+},
+"2026-12-30|Connecticut|Pick 4|Midday": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "9216",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
 },
 "2026-12-30|Delaware|Pick 3|Evening": {
 "added": "2026-12-30 21:12 CT",
@@ -38611,6 +38681,16 @@
 "status": "verified",
 "updated": "2026-12-30 15:08 CT"
 },
+"2026-12-30|Florida|Pick 3|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "172",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
+},
 "2026-12-30|Florida|Pick 3|Midday": {
 "added": "2026-12-30 15:14 CT",
 "history": [],
@@ -38620,6 +38700,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-30 15:14 CT"
+},
+"2026-12-30|Florida|Pick 4|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "8505",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
 },
 "2026-12-30|Florida|Pick 4|Midday": {
 "added": "2026-12-30 15:14 CT",
@@ -38661,6 +38751,16 @@
 "status": "verified",
 "updated": "2026-12-30 13:24 CT"
 },
+"2026-12-30|Georgia|Pick 3|Night": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "192",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
+},
 "2026-12-30|Georgia|Pick 4|Evening": {
 "added": "2026-12-30 18:20 CT",
 "history": [],
@@ -38680,6 +38780,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-30 13:24 CT"
+},
+"2026-12-30|Georgia|Pick 4|Night": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "6154",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
 },
 "2026-12-30|Georgia|Pick 5|Evening": {
 "added": "2026-12-30 18:20 CT",
@@ -38723,6 +38833,16 @@
 "status": "verified",
 "updated": "2026-12-30 16:03 CT"
 },
+"2026-12-30|Illinois|Pick 3|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "550",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
+},
 "2026-12-30|Illinois|Pick 3|Midday": {
 "added": "2026-12-30 15:14 CT",
 "history": [],
@@ -38732,6 +38852,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-30 15:14 CT"
+},
+"2026-12-30|Illinois|Pick 4|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "2406",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
 },
 "2026-12-30|Illinois|Pick 4|Midday": {
 "added": "2026-12-30 15:14 CT",
@@ -38743,6 +38873,16 @@
 "status": "verified",
 "updated": "2026-12-30 15:14 CT"
 },
+"2026-12-30|Indiana|Pick 3|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "737",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
+},
 "2026-12-30|Indiana|Pick 3|Midday": {
 "added": "2026-12-30 15:14 CT",
 "history": [],
@@ -38752,6 +38892,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-30 15:14 CT"
+},
+"2026-12-30|Indiana|Pick 4|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "3337",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
 },
 "2026-12-30|Indiana|Pick 4|Midday": {
 "added": "2026-12-30 15:14 CT",
@@ -38763,6 +38913,16 @@
 "status": "verified",
 "updated": "2026-12-30 15:14 CT"
 },
+"2026-12-30|Iowa|Pick 3|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "003",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
+},
 "2026-12-30|Iowa|Pick 3|Midday": {
 "added": "2026-12-30 15:14 CT",
 "history": [],
@@ -38772,6 +38932,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-30 15:14 CT"
+},
+"2026-12-30|Iowa|Pick 4|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "9712",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
 },
 "2026-12-30|Iowa|Pick 4|Midday": {
 "added": "2026-12-30 15:14 CT",
@@ -38783,6 +38953,16 @@
 "status": "verified",
 "updated": "2026-12-30 15:14 CT"
 },
+"2026-12-30|Kansas|Pick 3|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "102",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
+},
 "2026-12-30|Kansas|Pick 3|Midday": {
 "added": "2026-12-30 15:14 CT",
 "history": [],
@@ -38793,6 +38973,16 @@
 "status": "verified",
 "updated": "2026-12-30 15:14 CT"
 },
+"2026-12-30|Kentucky|Pick 3|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "090",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
+},
 "2026-12-30|Kentucky|Pick 3|Midday": {
 "added": "2026-12-30 15:14 CT",
 "history": [],
@@ -38802,6 +38992,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-30 15:14 CT"
+},
+"2026-12-30|Kentucky|Pick 4|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "5433",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
 },
 "2026-12-30|Kentucky|Pick 4|Midday": {
 "added": "2026-12-30 15:14 CT",
@@ -38944,6 +39144,26 @@
 "status": "verified",
 "updated": "2026-12-30 15:08 CT"
 },
+"2026-12-30|Minnesota|Pick 3|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "652",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
+},
+"2026-12-30|Mississippi|Pick 3|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "594",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
+},
 "2026-12-30|Mississippi|Pick 3|Midday": {
 "added": "2026-12-30 15:14 CT",
 "history": [],
@@ -38953,6 +39173,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-30 15:14 CT"
+},
+"2026-12-30|Mississippi|Pick 4|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "4469",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
 },
 "2026-12-30|Mississippi|Pick 4|Midday": {
 "added": "2026-12-30 15:14 CT",
@@ -38964,6 +39194,36 @@
 "status": "verified",
 "updated": "2026-12-30 15:14 CT"
 },
+"2026-12-30|Nebraska|Pick 3|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "690",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
+},
+"2026-12-30|Nebraska|Pick 4|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "8709",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
+},
+"2026-12-30|New Jersey|Pick 3|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "240",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
+},
 "2026-12-30|New Jersey|Pick 3|Midday": {
 "added": "2026-12-30 15:14 CT",
 "history": [],
@@ -38973,6 +39233,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-30 15:14 CT"
+},
+"2026-12-30|New Jersey|Pick 4|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "9860",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
 },
 "2026-12-30|New Jersey|Pick 4|Midday": {
 "added": "2026-12-30 15:14 CT",
@@ -38984,6 +39254,16 @@
 "status": "verified",
 "updated": "2026-12-30 15:14 CT"
 },
+"2026-12-30|New Mexico|Pick 3|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "329",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
+},
 "2026-12-30|New Mexico|Pick 3|Midday": {
 "added": "2026-12-30 15:14 CT",
 "history": [],
@@ -38993,6 +39273,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-30 15:14 CT"
+},
+"2026-12-30|New Mexico|Pick 4|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "2426",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
 },
 "2026-12-30|New Mexico|Pick 4|Midday": {
 "added": "2026-12-30 15:14 CT",
@@ -39004,6 +39294,16 @@
 "status": "verified",
 "updated": "2026-12-30 15:14 CT"
 },
+"2026-12-30|New York|Pick 3|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "406",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
+},
 "2026-12-30|New York|Pick 3|Midday": {
 "added": "2026-12-30 15:14 CT",
 "history": [],
@@ -39014,6 +39314,16 @@
 "status": "verified",
 "updated": "2026-12-30 15:14 CT"
 },
+"2026-12-30|New York|Pick 4|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "1601",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
+},
 "2026-12-30|New York|Pick 4|Midday": {
 "added": "2026-12-30 15:14 CT",
 "history": [],
@@ -39023,6 +39333,26 @@
 ],
 "status": "verified",
 "updated": "2026-12-30 15:14 CT"
+},
+"2026-12-30|North Carolina|Pick 3|Midday": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "516",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
+},
+"2026-12-30|North Carolina|Pick 4|Midday": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "3945",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
 },
 "2026-12-30|Ohio|Pick 3|Evening": {
 "added": "2026-12-30 21:12 CT",
@@ -39084,6 +39414,16 @@
 "status": "verified",
 "updated": "2026-12-30 11:58 CT"
 },
+"2026-12-30|Oklahoma|Pick 3|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "990",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
+},
 "2026-12-30|Oregon|Pick 4|1pm": {
 "added": "2026-12-30 16:03 CT",
 "history": [],
@@ -39103,6 +39443,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-30 18:50 CT"
+},
+"2026-12-30|Oregon|Pick 4|7pm": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "2323",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
 },
 "2026-12-30|Pennsylvania|Pick 3|Evening": {
 "added": "2026-12-30 18:21 CT",
@@ -39167,6 +39517,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-30 15:08 CT"
+},
+"2026-12-30|Rhode Island|Pick 4|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "9415",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
 },
 "2026-12-30|Rhode Island|Pick 4|Midday": {
 "added": "2026-12-30 15:14 CT",
@@ -39310,6 +39670,16 @@
 "status": "verified",
 "updated": "2026-12-30 10:48 CT"
 },
+"2026-12-30|Texas|Pick 3|Night": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "197",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
+},
 "2026-12-30|Texas|Pick 4|Day": {
 "added": "2026-12-30 15:14 CT",
 "history": [],
@@ -39339,6 +39709,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-30 10:48 CT"
+},
+"2026-12-30|Texas|Pick 4|Night": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "8995",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
 },
 "2026-12-30|Tri State|Pick 3|Evening": {
 "added": "2026-12-30 18:50 CT",
@@ -39380,6 +39760,16 @@
 "status": "verified",
 "updated": "2026-12-30 15:14 CT"
 },
+"2026-12-30|Virginia|Pick 3|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "144",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
+},
 "2026-12-30|Virginia|Pick 3|Midday": {
 "added": "2026-12-30 15:12 CT",
 "history": [],
@@ -39390,6 +39780,16 @@
 "status": "verified",
 "updated": "2026-12-30 15:12 CT"
 },
+"2026-12-30|Virginia|Pick 4|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "3719",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
+},
 "2026-12-30|Virginia|Pick 4|Midday": {
 "added": "2026-12-30 15:12 CT",
 "history": [],
@@ -39399,6 +39799,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-30 15:12 CT"
+},
+"2026-12-30|Virginia|Pick 5|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "98493",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
 },
 "2026-12-30|Virginia|Pick 5|Midday": {
 "added": "2026-12-30 15:08 CT",
@@ -39440,6 +39850,16 @@
 "status": "verified",
 "updated": "2026-12-30 15:12 CT"
 },
+"2026-12-30|Washington, D.C.|Pick 3|Night": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "205",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
+},
 "2026-12-30|Washington, D.C.|Pick 4|Evening": {
 "added": "2026-12-30 21:12 CT",
 "history": [],
@@ -39459,6 +39879,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-30 15:12 CT"
+},
+"2026-12-30|Washington, D.C.|Pick 4|Night": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "9780",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
 },
 "2026-12-30|Washington, D.C.|Pick 5|Evening": {
 "added": "2026-12-30 21:12 CT",
@@ -39490,6 +39920,16 @@
 "status": "verified",
 "updated": "2026-12-30 18:50 CT"
 },
+"2026-12-30|Wisconsin|Pick 3|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "244",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
+},
 "2026-12-30|Wisconsin|Pick 3|Midday": {
 "added": "2026-12-30 15:14 CT",
 "history": [],
@@ -39499,6 +39939,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-30 15:14 CT"
+},
+"2026-12-30|Wisconsin|Pick 4|Evening": {
+"added": "2026-12-31 00:12 CT",
+"history": [],
+"number": "6644",
+"sources": [
+"drawanalytics.com"
+],
+"status": "verified",
+"updated": "2026-12-31 00:12 CT"
 },
 "2026-12-30|Wisconsin|Pick 4|Midday": {
 "added": "2026-12-30 15:14 CT",

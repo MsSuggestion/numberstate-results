@@ -1,6 +1,6 @@
 
 
-const DATA_VERSION='2026-12-30.2112';
+const DATA_VERSION='2026-12-31.0012';
 
 
 
@@ -13338,6 +13338,50 @@ const DAILY_RESULTS = `
 2026-12-30|Washington, D.C.|Pick 4|Evening|9363
 2026-12-30|Tennessee|Pick 3|Evening|745
 2026-12-30|Tennessee|Pick 4|Evening|1250
+2026-12-30|New York|Pick 3|Evening|406
+2026-12-30|New York|Pick 4|Evening|1601
+2026-12-30|Texas|Pick 3|Night|197
+2026-12-30|Texas|Pick 4|Night|8995
+2026-12-30|Florida|Pick 3|Evening|172
+2026-12-30|Florida|Pick 4|Evening|8505
+2026-12-30|Virginia|Pick 3|Evening|144
+2026-12-30|Virginia|Pick 4|Evening|3719
+2026-12-30|Wisconsin|Pick 3|Evening|244
+2026-12-30|Wisconsin|Pick 4|Evening|6644
+2026-12-30|Colorado|Pick 3|Evening|718
+2026-12-30|Georgia|Pick 3|Night|192
+2026-12-30|Georgia|Pick 4|Night|6154
+2026-12-30|Illinois|Pick 3|Evening|550
+2026-12-30|Illinois|Pick 4|Evening|2406
+2026-12-30|North Carolina|Pick 3|Midday|516
+2026-12-30|North Carolina|Pick 4|Midday|3945
+2026-12-30|New Jersey|Pick 3|Evening|240
+2026-12-30|New Jersey|Pick 4|Evening|9860
+2026-12-30|Arizona|Pick 3|Evening|592
+2026-12-30|Arizona|Pick 4|Evening|7690
+2026-12-30|Indiana|Pick 3|Evening|737
+2026-12-30|Indiana|Pick 4|Evening|3337
+2026-12-30|Oregon|Pick 4|7pm|2323
+2026-12-30|Minnesota|Pick 3|Evening|652
+2026-12-30|Kentucky|Pick 3|Evening|090
+2026-12-30|Kentucky|Pick 4|Evening|5433
+2026-12-30|Oklahoma|Pick 3|Evening|990
+2026-12-30|Connecticut|Pick 3|Midday|890
+2026-12-30|Connecticut|Pick 4|Midday|9216
+2026-12-30|Iowa|Pick 3|Evening|003
+2026-12-30|Iowa|Pick 4|Evening|9712
+2026-12-30|Arkansas|Pick 3|Evening|599
+2026-12-30|Arkansas|Pick 4|Evening|5232
+2026-12-30|Kansas|Pick 3|Evening|102
+2026-12-30|Mississippi|Pick 3|Evening|594
+2026-12-30|Mississippi|Pick 4|Evening|4469
+2026-12-30|New Mexico|Pick 3|Evening|329
+2026-12-30|New Mexico|Pick 4|Evening|2426
+2026-12-30|Nebraska|Pick 3|Evening|690
+2026-12-30|Nebraska|Pick 4|Evening|8709
+2026-12-30|Rhode Island|Pick 4|Evening|9415
+2026-12-30|Washington, D.C.|Pick 3|Night|205
+2026-12-30|Washington, D.C.|Pick 4|Night|9780
 `.trim().split('\n').map(line=>{
   const [date,state,game,draw,number]=line.split('|');
   return {date,state,game,draw,number,source:'User-supplied results board'};
