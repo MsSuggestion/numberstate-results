@@ -13465,6 +13465,8 @@ const DAILY_RESULTS = `
 2026-12-31|Oregon|Pick 4|1pm|6182
 2026-12-31|Virginia|Pick 3|Midday|703
 2026-12-31|Virginia|Pick 4|Midday|7522
+2026-12-31|Washington, D.C.|Pick 3|Midday|279
+2026-12-31|Washington, D.C.|Pick 4|Midday|1356
 `.trim().split('\n').map(line=>{
   const [date,state,game,draw,number]=line.split('|');
   return {date,state,game,draw,number,source:'User-supplied results board'};
