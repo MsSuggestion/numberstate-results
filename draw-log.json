@@ -40120,6 +40120,16 @@
 "status": "verified",
 "updated": "2026-12-30 15:14 CT"
 },
+"2026-12-31|Arizona|Pick 3|Midday": {
+"added": "2026-12-31 17:01 CT",
+"history": [],
+"number": "624",
+"sources": [
+"owner board (Lottery Post)"
+],
+"status": "verified",
+"updated": "2026-12-31 17:01 CT"
+},
 "2026-12-31|Arizona|Pick 4|Midday": {
 "added": "2026-12-31 15:15 CT",
 "history": [],
@@ -40130,6 +40140,36 @@
 "status": "verified",
 "updated": "2026-12-31 15:15 CT"
 },
+"2026-12-31|Arkansas|Pick 3|Midday": {
+"added": "2026-12-31 17:01 CT",
+"history": [],
+"number": "778",
+"sources": [
+"owner board (Lottery Post)"
+],
+"status": "verified",
+"updated": "2026-12-31 17:01 CT"
+},
+"2026-12-31|Arkansas|Pick 4|Midday": {
+"added": "2026-12-31 17:01 CT",
+"history": [],
+"number": "2461",
+"sources": [
+"owner board (Lottery Post)"
+],
+"status": "verified",
+"updated": "2026-12-31 17:01 CT"
+},
+"2026-12-31|California|Pick 3|Midday": {
+"added": "2026-12-31 17:01 CT",
+"history": [],
+"number": "490",
+"sources": [
+"owner board (Lottery Post)"
+],
+"status": "verified",
+"updated": "2026-12-31 17:01 CT"
+},
 "2026-12-31|Colorado|Pick 3|Midday": {
 "added": "2026-12-31 15:15 CT",
 "history": [],
@@ -40139,6 +40179,26 @@
 ],
 "status": "verified",
 "updated": "2026-12-31 15:15 CT"
+},
+"2026-12-31|Connecticut|Pick 3|Midday": {
+"added": "2026-12-31 17:01 CT",
+"history": [],
+"number": "380",
+"sources": [
+"owner board (Lottery Post)"
+],
+"status": "verified",
+"updated": "2026-12-31 17:01 CT"
+},
+"2026-12-31|Connecticut|Pick 4|Midday": {
+"added": "2026-12-31 17:01 CT",
+"history": [],
+"number": "9537",
+"sources": [
+"owner board (Lottery Post)"
+],
+"status": "verified",
+"updated": "2026-12-31 17:01 CT"
 },
 "2026-12-31|Delaware|Pick 3|Midday": {
 "added": "2026-12-31 15:15 CT",
@@ -40219,6 +40279,26 @@
 ],
 "status": "verified",
 "updated": "2026-12-31 15:15 CT"
+},
+"2026-12-31|Idaho|Pick 3|Midday": {
+"added": "2026-12-31 17:01 CT",
+"history": [],
+"number": "750",
+"sources": [
+"owner board (Lottery Post)"
+],
+"status": "verified",
+"updated": "2026-12-31 17:01 CT"
+},
+"2026-12-31|Idaho|Pick 4|Midday": {
+"added": "2026-12-31 17:01 CT",
+"history": [],
+"number": "0859",
+"sources": [
+"owner board (Lottery Post)"
+],
+"status": "verified",
+"updated": "2026-12-31 17:01 CT"
 },
 "2026-12-31|Illinois|Pick 3|Midday": {
 "added": "2026-12-31 15:15 CT",
@@ -40520,6 +40600,16 @@
 "status": "verified",
 "updated": "2026-12-31 15:15 CT"
 },
+"2026-12-31|Oregon|Pick 4|1pm": {
+"added": "2026-12-31 17:01 CT",
+"history": [],
+"number": "6182",
+"sources": [
+"owner board (Lottery Post)"
+],
+"status": "verified",
+"updated": "2026-12-31 17:01 CT"
+},
 "2026-12-31|Pennsylvania|Pick 3|Midday": {
 "added": "2026-12-31 15:15 CT",
 "history": [],
@@ -40699,6 +40789,26 @@
 ],
 "status": "verified",
 "updated": "2026-12-31 15:15 CT"
+},
+"2026-12-31|Virginia|Pick 3|Midday": {
+"added": "2026-12-31 17:01 CT",
+"history": [],
+"number": "703",
+"sources": [
+"owner board (Lottery Post)"
+],
+"status": "verified",
+"updated": "2026-12-31 17:01 CT"
+},
+"2026-12-31|Virginia|Pick 4|Midday": {
+"added": "2026-12-31 17:01 CT",
+"history": [],
+"number": "7522",
+"sources": [
+"owner board (Lottery Post)"
+],
+"status": "verified",
+"updated": "2026-12-31 17:01 CT"
 },
 "2026-12-31|Wisconsin|Pick 3|Midday": {
 "added": "2026-12-31 15:15 CT",
