@@ -39018,6 +39018,17 @@
 "status": "verified",
 "updated": "2026-12-30 15:14 CT"
 },
+"2026-12-30|South Carolina|Pick 3|Evening": {
+"added": "2026-12-30 18:23 CT",
+"history": [],
+"number": "454",
+"sources": [
+"official SC screen",
+"owner paste"
+],
+"status": "verified",
+"updated": "2026-12-30 18:23 CT"
+},
 "2026-12-30|South Carolina|Pick 3|Midday": {
 "added": "2026-12-30 15:14 CT",
 "history": [],
@@ -39027,6 +39038,17 @@
 ],
 "status": "verified",
 "updated": "2026-12-30 15:14 CT"
+},
+"2026-12-30|South Carolina|Pick 4|Evening": {
+"added": "2026-12-30 18:23 CT",
+"history": [],
+"number": "8863",
+"sources": [
+"official SC screen",
+"owner paste"
+],
+"status": "verified",
+"updated": "2026-12-30 18:23 CT"
 },
 "2026-12-30|Tennessee|Pick 3|Midday": {
 "added": "2026-12-30 14:12 CT",
