@@ -13319,6 +13319,9 @@ const DAILY_RESULTS = `
 2026-12-30|Michigan|Pick 4|Evening|5616
 2026-12-30|West Virginia|Pick 3|Evening|429
 2026-12-30|West Virginia|Pick 4|Evening|0592
+2026-12-30|Oregon|Pick 4|4pm|7392
+2026-12-30|Tri State|Pick 3|Evening|512
+2026-12-30|Tri State|Pick 4|Evening|0016
 `.trim().split('\n').map(line=>{
   const [date,state,game,draw,number]=line.split('|');
   return {date,state,game,draw,number,source:'User-supplied results board'};
