@@ -40494,6 +40494,17 @@
 "status": "verified",
 "updated": "2026-12-31 15:15 CT"
 },
+"2026-12-31|Georgia|Pick 3|Night": {
+"added": "2026-12-31 23:25 CT",
+"history": [],
+"number": "211",
+"sources": [
+"ga lottery",
+"owner board"
+],
+"status": "verified",
+"updated": "2026-12-31 23:25 CT"
+},
 "2026-12-31|Georgia|Pick 4|Evening": {
 "added": "2026-12-31 21:12 CT",
 "history": [],
@@ -40513,6 +40524,17 @@
 ],
 "status": "verified",
 "updated": "2026-12-31 15:15 CT"
+},
+"2026-12-31|Georgia|Pick 4|Night": {
+"added": "2026-12-31 23:25 CT",
+"history": [],
+"number": "8409",
+"sources": [
+"ga lottery",
+"owner board"
+],
+"status": "verified",
+"updated": "2026-12-31 23:25 CT"
 },
 "2026-12-31|Georgia|Pick 5|Evening": {
 "added": "2026-12-31 21:12 CT",
