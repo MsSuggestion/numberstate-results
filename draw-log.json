@@ -42088,5 +42088,27 @@
 ],
 "status": "verified",
 "updated": "2027-01-01 10:05 CT"
+},
+"2027-01-01|Texas|Pick 3|Morning": {
+"added": "2027-01-01 10:10 CT",
+"history": [],
+"number": "883",
+"sources": [
+"texaslottery.com",
+"owner board"
+],
+"status": "verified",
+"updated": "2027-01-01 10:10 CT"
+},
+"2027-01-01|Texas|Pick 4|Morning": {
+"added": "2027-01-01 10:10 CT",
+"history": [],
+"number": "3724",
+"sources": [
+"texaslottery.com",
+"owner board"
+],
+"status": "verified",
+"updated": "2027-01-01 10:10 CT"
 }
 }
