@@ -60,7 +60,15 @@ def chip(it, listed, fmt_n=None):
     small = [f"{r:.2f}x"] + ([f"{src} sources"] if src else [])
     return f"<span class=it>{'🎯' if trig else ''}<b>{E(n)}</b> {fire(r)}{m}<small>{' · '.join(small)}</small></span>"
 
+# owner (Dec 31): take out every number that already came — a watch number whose box came in that state in the last 7 days is off the list
+CAME = defaultdict(set)
+_cut = str(dt.date.fromisoformat(LAST) - dt.timedelta(days=7))
+for _D in (D3, D4):
+    for _st, _L in _D.items():
+        for _d, _n in _L:
+            if _d > _cut: CAME[_st].add(bx(_n))
 def pick(items, cap=20):
+    items = [it for it in items if bx(it['n']) not in CAME.get(it.get('state'), set())]
     keep = [it for it in items if len(it.get('src') or []) >= 2 or float(it.get('due') or 0) >= 1.3]
     keep.sort(key=lambda it: (-(len(it.get('src') or []) >= 2), -min(5, int(float(it.get('due') or 0))), -len(it.get('src') or []), -float(it.get('due') or 0), it['n']))
     seen, out = set(), []
@@ -101,7 +109,7 @@ for st in ST3:
     nums = sorted([it for c in ('D', 'C') for it in W.get((c, st), [])], key=lambda it: -float(it.get('due') or 0))
     seen, nn = set(), []
     for it in nums:
-        if bx(it['n']) in seen or float(it.get('due') or 0) < 1.3: continue
+        if bx(it['n']) in seen or float(it.get('due') or 0) < 1.3 or bx(it['n']) in CAME.get(st, set()): continue
         seen.add(bx(it['n'])); nn.append(it)
         if len(nn) == 6: break
     if not top and not nn: continue
@@ -150,7 +158,7 @@ for st in ST4:
         famr[f].append((round(g / USUALF, 2), st, atl))
 for f in famr: famr[f].sort(reverse=True)
 def trig_nums(st, D):
-    its = [it for it in W.get(('A', st), []) if it['n'].count(D) == 3]
+    its = [it for it in W.get(('A', st), []) if it['n'].count(D) == 3 and bx(it['n']) not in CAME.get(st, set())]
     its.sort(key=lambda it: (-int(it.get('t') or 0), it['n']))
     return [[it['n'], int(it.get('t') or 0), False] for it in its[:3]]
 TR_FAMS = {f: [[st, r, trig_nums(st, fams[f])] for r, st, a in famr[f][:6]] for f in sorted(famr)}
