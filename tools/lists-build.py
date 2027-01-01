@@ -182,6 +182,10 @@ s = re.sub(r"const TR_ASOF='Flames and lateness: results through [^(']*\(Central
 s = re.sub(r"Reports · Most Due Trips · results through [A-Za-z]{3} [A-Za-z]{3} \d{1,2} night\$\{__old\('\d{4}-\d\d-\d\d'\)\}",
            f"Reports · Most Due Trips · results through {TL}${{__old('{TODAY}')}}", s)
 s = re.sub(r"\(results through [A-Za-z]{3} \d{1,2}\)", f"(results through {dt.date.fromisoformat(LAST).strftime('%b ')}{dt.date.fromisoformat(LAST).day})", s)
+s = s.replace("most overdue states (Dec 9) · which number (by triggers, Nov 8)", "most overdue states · which number (by triggers)")
+s = re.sub(r"Every family · most overdue states \([^)]*\) · which number \(by triggers[^)]*\)", f"Every family · most overdue states ({TL}) · which number (by triggers, {TL})", s)
+s = s.replace('<span class="tr-m">Nov 8:</span>', '<span class="tr-m">triggered:</span>').replace('not on the Nov 8 trigger list', 'no open trigger now')
+s = s.replace('"which number (by triggers)": from the Nov 8 report', '"which number (by triggers)": open triggers now, numbers that came taken out')
 open(os.path.join(OUT, 'todays-reports.js'), 'w').write(s)
 print('Lists by State:', asof, '|', {r['id']: len(r['rows']) for r in reports}, '| export:', 'yes' if X else 'NO (no 🎯 marks)')
 print('Most Due Trips top:', best[:5])
