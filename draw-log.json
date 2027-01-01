@@ -41308,6 +41308,17 @@
 "status": "verified",
 "updated": "2026-12-31 17:01 CT"
 },
+"2026-12-31|Washington, D.C.|Pick 3|Night": {
+"added": "2026-12-31 23:26 CT",
+"history": [],
+"number": "701",
+"sources": [
+"dc lottery",
+"owner board"
+],
+"status": "verified",
+"updated": "2026-12-31 23:26 CT"
+},
 "2026-12-31|Washington, D.C.|Pick 4|Evening": {
 "added": "2026-12-31 21:12 CT",
 "history": [],
@@ -41327,6 +41338,17 @@
 ],
 "status": "verified",
 "updated": "2026-12-31 17:01 CT"
+},
+"2026-12-31|Washington, D.C.|Pick 4|Night": {
+"added": "2026-12-31 23:26 CT",
+"history": [],
+"number": "0021",
+"sources": [
+"dc lottery",
+"owner board"
+],
+"status": "verified",
+"updated": "2026-12-31 23:26 CT"
 },
 "2026-12-31|Washington, D.C.|Pick 5|Evening": {
 "added": "2026-12-31 21:12 CT",
