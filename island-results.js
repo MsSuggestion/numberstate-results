@@ -7890,4 +7890,42 @@ window.ISLAND_RESULTS=`
 2026-12-31|Jamaica|Pick 4|Earlybird|3787
 2026-12-31|Jamaica|Pick 4|Morning|4809
 2026-12-31|Jamaica|Pick 4|Midday|3339
+2026-12-31|Saint Vincent and the Grenadines|Pick 3|Midday 4|565
+2026-12-31|Saint Vincent and the Grenadines|Pick 3|Midday 5|234
+2026-12-31|Saint Vincent and the Grenadines|Pick 3|Midday 6|509
+2026-12-31|Saint Vincent and the Grenadines|Pick 4|Midday 2|1476
+2026-12-31|Caribbean Multi-Island|Pick 3|Evening 1|872
+2026-12-31|Caribbean Multi-Island|Pick 3|Evening 2|344
+2026-12-31|Caribbean Multi-Island|Pick 3|Evening 3|681
+2026-12-31|Caribbean Multi-Island|Pick 3|Evening 4|173
+2026-12-31|Caribbean Multi-Island|Pick 3|Evening 5|995
+2026-12-31|Caribbean Multi-Island|Pick 3|Evening 6|487
+2026-12-31|Caribbean Multi-Island|Pick 4|Evening 1|3982
+2026-12-31|Caribbean Multi-Island|Pick 4|Evening 2|6044
+2026-12-31|Caribbean Multi-Island|Pick 4|Evening 3|1471
+2026-12-31|Caribbean Multi-Island|Pick 4|Evening 4|1590
+2026-12-31|Caribbean Multi-Island|Pick 4|Evening 5|8514
+2026-12-31|Caribbean Multi-Island|Pick 4|Evening 6|9187
+2026-12-31|Dominica|Pick 3|Evening 1|390
+2026-12-31|Dominica|Pick 3|Evening 2|239
+2026-12-31|Dominica|Pick 4|Evening 1|2729
+2026-12-31|Grenada|Pick 3|Evening 1|888
+2026-12-31|Grenada|Pick 3|Evening 2|118
+2026-12-31|Grenada|Pick 4|Evening 1|0854
+2026-12-31|Grenada|Pick 4|Evening 2|5247
+2026-12-31|Guyana|Pick 3|Evening 1|916
+2026-12-31|Guyana|Pick 4|Evening 1|0337
+2026-12-31|Jamaica|Pick 3|Evening 1|856
+2026-12-31|Jamaica|Pick 3|Evening 2|220
+2026-12-31|Jamaica|Pick 4|Evening 1|4354
+2026-12-31|Jamaica|Pick 4|Evening 2|6156
+2026-12-31|Saint Lucia|Pick 3|Evening 1|940
+2026-12-31|Saint Lucia|Pick 3|Evening 2|745
+2026-12-31|Saint Lucia|Pick 4|Evening 1|4894
+2026-12-31|Saint Vincent and the Grenadines|Pick 3|Evening 1|999
+2026-12-31|Saint Vincent and the Grenadines|Pick 3|Evening 2|680
+2026-12-31|Saint Vincent and the Grenadines|Pick 3|Evening 3|741
+2026-12-31|Saint Vincent and the Grenadines|Pick 4|Evening 1|2651
+2026-12-31|Trinidad and Tobago|Pick 4|Evening 1|9357
+2026-12-31|Trinidad and Tobago|Pick 4|Evening 2|3306
 `;
