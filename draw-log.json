@@ -41218,6 +41218,17 @@
 "status": "verified",
 "updated": "2026-12-31 15:15 CT"
 },
+"2026-12-31|Texas|Pick 3|Night": {
+"added": "2026-12-31 23:30 CT",
+"history": [],
+"number": "204",
+"sources": [
+"texaslottery.com",
+"owner board"
+],
+"status": "verified",
+"updated": "2026-12-31 23:30 CT"
+},
 "2026-12-31|Texas|Pick 4|Day": {
 "added": "2026-12-31 15:15 CT",
 "history": [],
@@ -41247,6 +41258,17 @@
 ],
 "status": "verified",
 "updated": "2026-12-31 15:15 CT"
+},
+"2026-12-31|Texas|Pick 4|Night": {
+"added": "2026-12-31 23:30 CT",
+"history": [],
+"number": "1465",
+"sources": [
+"texaslottery.com",
+"owner board"
+],
+"status": "verified",
+"updated": "2026-12-31 23:30 CT"
 },
 "2026-12-31|Tri State|Pick 3|Midday": {
 "added": "2026-12-31 15:15 CT",
