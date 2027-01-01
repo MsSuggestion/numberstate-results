@@ -121,6 +121,31 @@ for st in ST3:
     od[st] = dict(stars=[], h=h + "</div>")
 reports.append(dict(id='od', title='🔥 Overdue now · pairs & numbers', rows=od,
     leg=f"{THRU} · top 6 in each row · Pairs = two digits together in one winning number (a double counts when the digit shows twice) · 🪞 = mirror pair · 🔥 = gap ÷ usual gap (🔥 1.3× · 🔥🔥 2× · 🔥🔥🔥 3× · 🔥🔥🔥🔥 4× · 🔥🔥🔥🔥🔥 5×+) · 🎯 = also triggered · a long gap does not make a number more likely"))
+# owner (Dec 31): a pair missing in EVERY draw of a state (Morning / Midday / Evening / Night counted on their own)
+_RES = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'daily-results.js')
+SESS = defaultdict(lambda: defaultdict(list))
+for _l in open(_RES, encoding='utf-8'):
+    _p = _l.strip().split('|')
+    if len(_p) == 5 and _p[2] == 'Pick 3' and _p[1] not in CAN_SKIP: SESS[_p[1]][_p[3]].append((_p[0], _p[4]))
+_ORD = {'Morning': 0, 'Day': 1, 'Midday': 1, 'Evening': 2, 'Night': 3}
+md = {}
+for st, S in SESS.items():
+    draws = sorted((d for d in S if len(S[d]) >= 20), key=lambda d: _ORD.get(d, 9))
+    if len(draws) < 2: continue
+    out = []
+    for p in PAIRS_ALL:
+        g = {}
+        for d in draws:
+            L = sorted(S[d]); k = since(L, lambda n, p=p: haspair(n, p)); g[d] = (len(L) if k is None else k, k is None)
+        r = {d: g[d][0] / USUALP(p) for d in draws}
+        if min(r.values()) >= 1.3: out.append((min(r.values()), p, g, r))
+    out.sort(reverse=True)
+    if not out: continue
+    h = "<div class=main><span class=it><span class=tag>Missing in every draw · " + ' · '.join(draws) + "</span></span>" + ' '.join(
+        f"<span class=it><b>{p}</b> {fire(mn)}<small>" + ' · '.join(f"{d} {g[d][0]}{'+' if g[d][1] else ''} ({r[d]:.1f}x)" for d in draws) + f" · 🪞{bx(mir(p))}</small></span>" for mn, p, g, r in out[:8]) + "</div>"
+    md[st] = dict(stars=['★ MISSING EVERY DRAW'] if out and out[0][0] >= 2 else [], h=h)
+reports.append(dict(id='md', title='Pairs missing in every draw', rows=md,
+    leg=f"States with more than one Pick 3 draw · each draw (Morning, Midday/Day, Evening, Night) counted on its own · a pair shows only when it is gone 1.3× its usual gap or more in EVERY draw of that state · 🔥 = the smallest of those · + = not seen since the draw-by-draw records start (early October) · {THRU} · a long gap does not make a pair more likely"))
 reports.append(dict(id='dd', title='Pick 4 Double-Doubles', rows=catrows(['B'], ST4, [('★ DD', hot)]),
     leg=f"States A–Z · each number = a double-double box (all 6 orders count) · 🎯 triggered: 2+ sources agree, still open · 🔥 gone longer than its usual gap in that state · 🪞 mirror also listed · {THRU}"))
 reports.append(dict(id='t', title='Pick 4 Triples', rows=catrows(['A'], ST4, [('★ P4 TRIP', hot)]),
