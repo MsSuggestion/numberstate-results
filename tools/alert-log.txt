@@ -16,3 +16,7 @@
 2026-12-30|Michigan|Pick 4|Evening|5616
 2026-12-30|Florida|Pick 4|Evening|8505
 2026-12-30|Connecticut|Pick 4|Midday|9216
+2026-12-31|Illinois|Pick 4|Midday|1890
+2026-12-31|Iowa|Pick 4|Midday|7371
+2026-12-31|Tennessee|Pick 4|Evening|0729
+2026-12-31|Jamaica|Pick 4|Midday|3339
