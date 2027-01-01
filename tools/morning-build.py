@@ -218,6 +218,7 @@ isdbl = lambda n: sorted(Counter(n).values()) == [1, 2]
 DBL = [bx(str(a) * 2 + str(b)) for a in range(10) for b in range(10) if a != b]
 USUALD = 1000 / 3
 prev = json.load(open(PREV)) if PREV != '-' else {}
+PREVD = prev.get('date') or '2026-12-11'   # owner (Dec 31): 📋 = on the previous list (yesterday's), not played since
 prevnums = {}
 for st, r in prev.get('rows', {}).items():
     prevnums[st] = re.findall(r'<b>(\d{3})</b>', r.get('d', ''))
@@ -230,6 +231,9 @@ for r in yrows:
 watch = defaultdict(set)
 for x in X['states']:
     if x['c'] == 'D':
+        d0 = (x.get('last') or {}).get('d') or ''
+        Lw = seq.get((x['state'], '3'), [])
+        if d0 and any(d > d0 and bx(m) == bx(x['n']) for d, m in Lw[-300:]): continue   # owner (Dec 31): came after its newest trigger = off
         watch[x['state']].add(bx(x['n']))
 states = sorted({st for (st, g) in seq if g == '3' and st not in ISL and st != 'Germany'}, key=str.lower)
 rowsout = {}
@@ -246,11 +250,11 @@ for st in states:
     for n in prevnums.get(st, []):
         b = bx(n)
         # still not played in that state since the Dec 11 list
-        if b in DBL and not any(bx(m) == b for d, m in L if d >= '2026-12-11'): carry.add(b)
+        if b in DBL and not any(bx(m) == b for d, m in L if d >= str(dt.date.fromisoformat(PREVD) - dt.timedelta(days=1))): carry.add(b)
     listed = {c for c in DBL if c in watch[st] or c in ins or ratio[c] >= 1.3 or c in carry}
     def chipn(c):
         f = fl(ratio[c]) if ratio[c] >= 1.3 else ''
-        t = ' '.join(x for x in [f, '🎯' if c in watch[st] else '', '📋' if c in carry else '', '🔗' if c in ins else '', '🪞' if bx(mir(c)) in listed else ''] if x)
+        t = ' '.join(x for x in [f, '🎯' if c in watch[st] else '', '📋' if (c in carry and c not in watch[st] and c not in ins and ratio[c] < 1.3) else '', '🔗' if c in ins else '', '🪞' if bx(mir(c)) in listed else ''] if x)
         return f'<span class=c><b>{c}</b> {t}<i>{ratio[c]:.1f}x</i></span>'
     order = sorted(listed, key=lambda c: (-(c in watch[st]), -ratio[c]))
     mirs = sorted({bx(mir(c)) for c in listed if c in watch[st]} - listed)
@@ -274,7 +278,7 @@ toph = (f"<div class=pk><h3>📌 Pairs for {labl(TODAY)}</h3><div class=dd><b>�
         f"<div class=gb><h3>⭐ Your watch</h3><p>" + ' · '.join(f"{n} / {mir(n)} — {fmtn(g)}" for g, n in wl) + "</p>"
         "<p><b>Your 30-number list (all kept):</b> 008 030 060 090 112 121 225 242 255 266 337 339 344 353 366 373 424 448 599 636 664 696 737 771 799 855 881 955 959 977.</p></div>")
 legend = ("States A–Z · number + flames · 🔥 = gone longer than its usual gap in that state (🔥 1.3× · 🔥🔥 1.5× · 🔥🔥🔥 2× · 🔥🔥🔥🔥 2.5× · 🔥🔥🔥🔥🔥 3×+) · "
-          "🎯 = on the app's Pick 3 doubles watch, still open · 📋 = on the Dec 11 list, not played since in that state · 🔗 = found inside yesterday's Pick 4 in that state · "
+          "🎯 = on the app's Pick 3 doubles watch, still open · 📋 = kept from the " + (lab(PREVD) if PREVD else 'earlier') + " list (not played since in that state) · 🔗 = found inside yesterday's Pick 4 in that state · "
           "🪞 = its +5 mirror is also listed · Mirrors (related only · not watched) = the +5 mirror of a 🎯 number (← which one) · small = times its usual gap · "
           "★ DOUBLE = state gone 1.3×+ its usual gap for any double · ★ TRIP = same for any triple · "
           f"draws through {lab(LAST)} night · Draw history, past results. It doesn't change the chance. 18+ · 1-800-MY-RESET")

@@ -67,8 +67,15 @@ for _D in (D3, D4):
     for _st, _L in _D.items():
         for _d, _n in _L:
             if _d > _cut: CAME[_st].add(bx(_n))
+def came_after(it):
+    # owner (Dec 31): a watch number that came (any order) after its newest trigger is off
+    d0 = (it.get('last') or {}).get('d')
+    if not d0: return False
+    L = D3.get(it['state']) if it.get('game') == 'Pick 3' or len(it['n']) == 3 else D4.get(it['state'])
+    b = bx(it['n'])
+    return any(d > d0 and bx(n) == b for d, n in (L or [])[-400:])
 def pick(items, cap=20):
-    items = [it for it in items if bx(it['n']) not in CAME.get(it.get('state'), set())]
+    items = [it for it in items if bx(it['n']) not in CAME.get(it.get('state'), set()) and not came_after(it)]
     keep = [it for it in items if len(it.get('src') or []) >= 2 or float(it.get('due') or 0) >= 1.3]
     keep.sort(key=lambda it: (-(len(it.get('src') or []) >= 2), -min(5, int(float(it.get('due') or 0))), -len(it.get('src') or []), -float(it.get('due') or 0), it['n']))
     seen, out = set(), []
