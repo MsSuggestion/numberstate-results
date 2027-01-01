@@ -1,6 +1,6 @@
 
 
-const DATA_VERSION='2026-12-31.2330';
+const DATA_VERSION='2027-01-01.0014';
 
 
 
@@ -13518,6 +13518,42 @@ const DAILY_RESULTS = `
 2026-12-31|Texas|Pick 4|Night|1465
 2026-12-31|Virginia|Pick 3|Evening|133
 2026-12-31|Virginia|Pick 4|Evening|2055
+2026-12-31|New York|Pick 3|Evening|673
+2026-12-31|New York|Pick 4|Evening|1498
+2026-12-31|Tri State|Pick 3|Evening|262
+2026-12-31|Tri State|Pick 4|Evening|0754
+2026-12-31|Wisconsin|Pick 3|Evening|509
+2026-12-31|Wisconsin|Pick 4|Evening|9830
+2026-12-31|Washington|Pick 3|Evening|254
+2026-12-31|Colorado|Pick 3|Evening|713
+2026-12-31|Illinois|Pick 3|Evening|702
+2026-12-31|Illinois|Pick 4|Evening|0330
+2026-12-31|New Jersey|Pick 3|Evening|561
+2026-12-31|New Jersey|Pick 4|Evening|0542
+2026-12-31|Arizona|Pick 3|Evening|802
+2026-12-31|Arizona|Pick 4|Evening|5702
+2026-12-31|Indiana|Pick 3|Evening|620
+2026-12-31|Indiana|Pick 4|Evening|7722
+2026-12-31|Oregon|Pick 4|7pm|1153
+2026-12-31|Oregon|Pick 4|4pm|0454
+2026-12-31|Minnesota|Pick 3|Evening|698
+2026-12-31|Kentucky|Pick 3|Evening|001
+2026-12-31|Kentucky|Pick 4|Evening|1732
+2026-12-31|Oklahoma|Pick 3|Evening|191
+2026-12-31|Iowa|Pick 3|Evening|803
+2026-12-31|Iowa|Pick 4|Evening|6447
+2026-12-31|Arkansas|Pick 3|Evening|046
+2026-12-31|Arkansas|Pick 4|Evening|3261
+2026-12-31|Kansas|Pick 3|Evening|304
+2026-12-31|Mississippi|Pick 3|Evening|085
+2026-12-31|Mississippi|Pick 4|Evening|2557
+2026-12-31|New Mexico|Pick 3|Evening|714
+2026-12-31|New Mexico|Pick 4|Evening|0538
+2026-12-31|Nebraska|Pick 3|Evening|571
+2026-12-31|Nebraska|Pick 4|Evening|4040
+2026-12-31|Rhode Island|Pick 4|Evening|4086
+2026-12-31|West Virginia|Pick 3|Evening|355
+2026-12-31|West Virginia|Pick 4|Evening|5996
 `.trim().split('\n').map(line=>{
   const [date,state,game,draw,number]=line.split('|');
   return {date,state,game,draw,number,source:'User-supplied results board'};
