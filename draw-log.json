@@ -38550,6 +38550,16 @@
 "status": "verified",
 "updated": "2026-12-30 15:14 CT"
 },
+"2026-12-30|Atlantic Canada|Pick 4|Evening": {
+"added": "2026-12-31 18:07 CT",
+"history": [],
+"number": "9303",
+"sources": [
+"owner board (Lottery Post)"
+],
+"status": "verified",
+"updated": "2026-12-31 18:07 CT"
+},
 "2026-12-30|California|Pick 3|Evening": {
 "added": "2026-12-30 21:12 CT",
 "history": [],
@@ -39564,6 +39574,16 @@
 "status": "verified",
 "updated": "2026-12-31 00:12 CT"
 },
+"2026-12-30|Ontario|Pick 3|Evening": {
+"added": "2026-12-31 18:07 CT",
+"history": [],
+"number": "788",
+"sources": [
+"owner board (Lottery Post)"
+],
+"status": "verified",
+"updated": "2026-12-31 18:07 CT"
+},
 "2026-12-30|Ontario|Pick 3|Midday": {
 "added": "2026-12-31 17:03 CT",
 "history": [],
@@ -39573,6 +39593,16 @@
 ],
 "status": "verified",
 "updated": "2026-12-31 17:03 CT"
+},
+"2026-12-30|Ontario|Pick 4|Evening": {
+"added": "2026-12-31 18:07 CT",
+"history": [],
+"number": "5312",
+"sources": [
+"owner board (Lottery Post)"
+],
+"status": "verified",
+"updated": "2026-12-31 18:07 CT"
 },
 "2026-12-30|Ontario|Pick 4|Midday": {
 "added": "2026-12-31 17:03 CT",
@@ -39688,6 +39718,16 @@
 "status": "verified",
 "updated": "2026-12-30 15:08 CT"
 },
+"2026-12-30|Puerto Rico|Pick 3|Evening": {
+"added": "2026-12-31 18:07 CT",
+"history": [],
+"number": "469",
+"sources": [
+"owner board (Lottery Post)"
+],
+"status": "verified",
+"updated": "2026-12-31 18:07 CT"
+},
 "2026-12-30|Puerto Rico|Pick 3|Midday": {
 "added": "2026-12-31 17:03 CT",
 "history": [],
@@ -39698,6 +39738,16 @@
 "status": "verified",
 "updated": "2026-12-31 17:03 CT"
 },
+"2026-12-30|Puerto Rico|Pick 4|Evening": {
+"added": "2026-12-31 18:07 CT",
+"history": [],
+"number": "2843",
+"sources": [
+"owner board (Lottery Post)"
+],
+"status": "verified",
+"updated": "2026-12-31 18:07 CT"
+},
 "2026-12-30|Puerto Rico|Pick 4|Midday": {
 "added": "2026-12-31 17:03 CT",
 "history": [],
@@ -39707,6 +39757,26 @@
 ],
 "status": "verified",
 "updated": "2026-12-31 17:03 CT"
+},
+"2026-12-30|Qu\u00e9bec|Pick 3|Evening": {
+"added": "2026-12-31 18:07 CT",
+"history": [],
+"number": "730",
+"sources": [
+"owner board (Lottery Post)"
+],
+"status": "verified",
+"updated": "2026-12-31 18:07 CT"
+},
+"2026-12-30|Qu\u00e9bec|Pick 4|Evening": {
+"added": "2026-12-31 18:07 CT",
+"history": [],
+"number": "6694",
+"sources": [
+"owner board (Lottery Post)"
+],
+"status": "verified",
+"updated": "2026-12-31 18:07 CT"
 },
 "2026-12-30|Rhode Island|Pick 4|Evening": {
 "added": "2026-12-31 00:12 CT",
@@ -40119,6 +40189,26 @@
 ],
 "status": "verified",
 "updated": "2026-12-30 18:50 CT"
+},
+"2026-12-30|Western Canada|Pick 3|Evening": {
+"added": "2026-12-31 18:07 CT",
+"history": [],
+"number": "303",
+"sources": [
+"owner board (Lottery Post)"
+],
+"status": "verified",
+"updated": "2026-12-31 18:07 CT"
+},
+"2026-12-30|Western Canada|Pick 4|Evening": {
+"added": "2026-12-31 18:07 CT",
+"history": [],
+"number": "4326",
+"sources": [
+"owner board (Lottery Post)"
+],
+"status": "verified",
+"updated": "2026-12-31 18:07 CT"
 },
 "2026-12-30|Wisconsin|Pick 3|Evening": {
 "added": "2026-12-31 00:12 CT",
