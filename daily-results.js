@@ -1,6 +1,6 @@
 
 
-const DATA_VERSION='2027-01-01.1010';
+const DATA_VERSION='2027-01-01.1512';
 
 
 
@@ -13578,6 +13578,59 @@ const DAILY_RESULTS = `
 2027-01-01|Tennessee|Pick 4|Morning|3317
 2027-01-01|Texas|Pick 3|Morning|883
 2027-01-01|Texas|Pick 4|Morning|3724
+2027-01-01|New York|Pick 3|Midday|483
+2027-01-01|New York|Pick 4|Midday|3450
+2027-01-01|Texas|Pick 3|Day|295
+2027-01-01|Texas|Pick 4|Day|5489
+2027-01-01|Florida|Pick 3|Midday|030
+2027-01-01|Florida|Pick 4|Midday|3886
+2027-01-01|Ohio|Pick 3|Midday|110
+2027-01-01|Ohio|Pick 4|Midday|1042
+2027-01-01|Ohio|Pick 5|Midday|69452
+2027-01-01|Massachusetts|Pick 4|Midday|3212
+2027-01-01|Maryland|Pick 3|Midday|240
+2027-01-01|Maryland|Pick 4|Midday|4619
+2027-01-01|Pennsylvania|Pick 3|Midday|584
+2027-01-01|Pennsylvania|Pick 4|Midday|5517
+2027-01-01|Pennsylvania|Pick 5|Midday|39084
+2027-01-01|Tri State|Pick 3|Midday|638
+2027-01-01|Tri State|Pick 4|Midday|9898
+2027-01-01|Wisconsin|Pick 3|Midday|579
+2027-01-01|Wisconsin|Pick 4|Midday|3167
+2027-01-01|Delaware|Pick 3|Midday|688
+2027-01-01|Delaware|Pick 4|Midday|7713
+2027-01-01|Michigan|Pick 3|Midday|524
+2027-01-01|Michigan|Pick 4|Midday|7546
+2027-01-01|Colorado|Pick 3|Midday|128
+2027-01-01|Georgia|Pick 3|Midday|977
+2027-01-01|Georgia|Pick 4|Midday|5516
+2027-01-01|Georgia|Pick 5|Midday|49910
+2027-01-01|Illinois|Pick 3|Midday|794
+2027-01-01|Illinois|Pick 4|Midday|3918
+2027-01-01|New Jersey|Pick 3|Midday|730
+2027-01-01|New Jersey|Pick 4|Midday|7618
+2027-01-01|Arizona|Pick 3|Midday|820
+2027-01-01|Arizona|Pick 4|Midday|8456
+2027-01-01|Indiana|Pick 3|Midday|670
+2027-01-01|Indiana|Pick 4|Midday|9112
+2027-01-01|South Carolina|Pick 3|Midday|360
+2027-01-01|South Carolina|Pick 4|Midday|5224
+2027-01-01|Kentucky|Pick 3|Midday|839
+2027-01-01|Kentucky|Pick 4|Midday|6683
+2027-01-01|Iowa|Pick 3|Midday|531
+2027-01-01|Iowa|Pick 4|Midday|3877
+2027-01-01|Arkansas|Pick 3|Midday|484
+2027-01-01|Arkansas|Pick 4|Midday|0234
+2027-01-01|Kansas|Pick 3|Midday|104
+2027-01-01|Mississippi|Pick 3|Midday|421
+2027-01-01|Mississippi|Pick 4|Midday|0751
+2027-01-01|New Mexico|Pick 3|Midday|812
+2027-01-01|New Mexico|Pick 4|Midday|1689
+2027-01-01|Rhode Island|Pick 4|Midday|6375
+2027-01-01|Washington, D.C.|Pick 3|Midday|421
+2027-01-01|Washington, D.C.|Pick 4|Midday|3982
+2027-01-01|Tennessee|Pick 3|Midday|290
+2027-01-01|Tennessee|Pick 4|Midday|3373
 `.trim().split('\n').map(line=>{
   const [date,state,game,draw,number]=line.split('|');
   return {date,state,game,draw,number,source:'User-supplied results board'};
