@@ -1,6 +1,6 @@
 
 
-const DATA_VERSION='2027-01-01.2112';
+const DATA_VERSION='2027-01-02.0012';
 
 
 
@@ -13658,6 +13658,59 @@ const DAILY_RESULTS = `
 2027-01-01|Washington, D.C.|Pick 4|Evening|2783
 2027-01-01|Tennessee|Pick 3|Evening|283
 2027-01-01|Tennessee|Pick 4|Evening|7911
+2027-01-01|New York|Pick 3|Evening|741
+2027-01-01|New York|Pick 4|Evening|7811
+2027-01-01|Texas|Pick 3|Night|200
+2027-01-01|Texas|Pick 4|Night|8891
+2027-01-01|Florida|Pick 3|Evening|150
+2027-01-01|Florida|Pick 4|Evening|5010
+2027-01-01|Virginia|Pick 3|Evening|497
+2027-01-01|Virginia|Pick 3|Midday|310
+2027-01-01|Virginia|Pick 4|Evening|0929
+2027-01-01|Virginia|Pick 4|Midday|5099
+2027-01-01|Tri State|Pick 3|Evening|394
+2027-01-01|Tri State|Pick 4|Evening|3628
+2027-01-01|Wisconsin|Pick 3|Evening|804
+2027-01-01|Wisconsin|Pick 4|Evening|1734
+2027-01-01|Washington|Pick 3|Evening|442
+2027-01-01|Colorado|Pick 3|Evening|607
+2027-01-01|Georgia|Pick 3|Night|471
+2027-01-01|Georgia|Pick 4|Night|2031
+2027-01-01|Illinois|Pick 3|Evening|695
+2027-01-01|Illinois|Pick 4|Evening|2475
+2027-01-01|North Carolina|Pick 3|Midday|240
+2027-01-01|North Carolina|Pick 4|Midday|5751
+2027-01-01|New Jersey|Pick 3|Evening|579
+2027-01-01|New Jersey|Pick 4|Evening|9981
+2027-01-01|Arizona|Pick 3|Evening|979
+2027-01-01|Arizona|Pick 4|Evening|9041
+2027-01-01|Indiana|Pick 3|Evening|030
+2027-01-01|Indiana|Pick 4|Evening|4357
+2027-01-01|Oregon|Pick 4|7pm|2026
+2027-01-01|Oregon|Pick 4|4pm|7634
+2027-01-01|Oregon|Pick 4|1pm|4599
+2027-01-01|Minnesota|Pick 3|Evening|104
+2027-01-01|Kentucky|Pick 3|Evening|333
+2027-01-01|Kentucky|Pick 4|Evening|3563
+2027-01-01|Oklahoma|Pick 3|Evening|391
+2027-01-01|Connecticut|Pick 3|Midday|126
+2027-01-01|Connecticut|Pick 4|Midday|1201
+2027-01-01|Iowa|Pick 3|Evening|775
+2027-01-01|Iowa|Pick 4|Evening|1076
+2027-01-01|Arkansas|Pick 3|Evening|612
+2027-01-01|Arkansas|Pick 4|Evening|7319
+2027-01-01|Kansas|Pick 3|Evening|591
+2027-01-01|Mississippi|Pick 3|Evening|987
+2027-01-01|Mississippi|Pick 4|Evening|6158
+2027-01-01|New Mexico|Pick 3|Evening|742
+2027-01-01|New Mexico|Pick 4|Evening|7662
+2027-01-01|Nebraska|Pick 3|Evening|901
+2027-01-01|Nebraska|Pick 4|Evening|7099
+2027-01-01|Rhode Island|Pick 4|Evening|2080
+2027-01-01|Washington, D.C.|Pick 3|Night|808
+2027-01-01|Washington, D.C.|Pick 4|Night|7918
+2027-01-01|West Virginia|Pick 3|Evening|360
+2027-01-01|West Virginia|Pick 4|Evening|3221
 `.trim().split('\n').map(line=>{
   const [date,state,game,draw,number]=line.split('|');
   return {date,state,game,draw,number,source:'User-supplied results board'};
