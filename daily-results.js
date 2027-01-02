@@ -1,6 +1,6 @@
 
 
-const DATA_VERSION='2027-01-02.0012';
+const DATA_VERSION='2027-01-02.0823';
 
 
 
@@ -13711,6 +13711,30 @@ const DAILY_RESULTS = `
 2027-01-01|Washington, D.C.|Pick 4|Night|7918
 2027-01-01|West Virginia|Pick 3|Evening|360
 2027-01-01|West Virginia|Pick 4|Evening|3221
+2027-01-01|Connecticut|Pick 3|Evening|152
+2027-01-01|Connecticut|Pick 4|Evening|8427
+2027-01-01|Idaho|Pick 3|Midday|884
+2027-01-01|Idaho|Pick 4|Midday|3059
+2027-01-01|Idaho|Pick 3|Evening|310
+2027-01-01|Idaho|Pick 4|Evening|0073
+2027-01-01|Louisiana|Pick 3|Evening|278
+2027-01-01|Louisiana|Pick 4|Evening|8867
+2027-01-01|Missouri|Pick 3|Midday|077
+2027-01-01|Missouri|Pick 4|Midday|8289
+2027-01-01|Missouri|Pick 3|Evening|805
+2027-01-01|Missouri|Pick 4|Evening|1882
+2027-01-01|North Carolina|Pick 3|Evening|048
+2027-01-01|North Carolina|Pick 4|Evening|4433
+2027-01-01|Oregon|Pick 4|10pm|9203
+2027-01-01|Atlantic Canada|Pick 4|Evening|2916
+2027-01-01|Ontario|Pick 3|Midday|706
+2027-01-01|Ontario|Pick 4|Midday|5595
+2027-01-01|Ontario|Pick 3|Evening|809
+2027-01-01|Ontario|Pick 4|Evening|2481
+2027-01-01|Québec|Pick 3|Evening|164
+2027-01-01|Québec|Pick 4|Evening|0027
+2027-01-01|Western Canada|Pick 3|Evening|367
+2027-01-01|Western Canada|Pick 4|Evening|6434
 `.trim().split('\n').map(line=>{
   const [date,state,game,draw,number]=line.split('|');
   return {date,state,game,draw,number,source:'User-supplied results board'};

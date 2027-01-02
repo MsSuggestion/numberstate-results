@@ -7928,4 +7928,42 @@ window.ISLAND_RESULTS=`
 2026-12-31|Saint Vincent and the Grenadines|Pick 4|Evening 1|2651
 2026-12-31|Trinidad and Tobago|Pick 4|Evening 1|9357
 2026-12-31|Trinidad and Tobago|Pick 4|Evening 2|3306
+2027-01-01|Caribbean Multi-Island|Pick 3|Midday 1|085
+2027-01-01|Caribbean Multi-Island|Pick 3|Midday 2|812
+2027-01-01|Caribbean Multi-Island|Pick 3|Midday 3|183
+2027-01-01|Caribbean Multi-Island|Pick 3|Midday 4|642
+2027-01-01|Caribbean Multi-Island|Pick 3|Midday 5|937
+2027-01-01|Caribbean Multi-Island|Pick 3|Midday 6|377
+2027-01-01|Caribbean Multi-Island|Pick 3|Evening 1|960
+2027-01-01|Caribbean Multi-Island|Pick 3|Evening 2|971
+2027-01-01|Caribbean Multi-Island|Pick 3|Evening 3|509
+2027-01-01|Caribbean Multi-Island|Pick 3|Evening 4|823
+2027-01-01|Caribbean Multi-Island|Pick 3|Evening 5|760
+2027-01-01|Caribbean Multi-Island|Pick 3|Evening 6|134
+2027-01-01|Caribbean Multi-Island|Pick 4|Midday 1|1460
+2027-01-01|Caribbean Multi-Island|Pick 4|Midday 2|7077
+2027-01-01|Caribbean Multi-Island|Pick 4|Midday 3|1419
+2027-01-01|Caribbean Multi-Island|Pick 4|Midday 4|5524
+2027-01-01|Caribbean Multi-Island|Pick 4|Midday 5|5939
+2027-01-01|Caribbean Multi-Island|Pick 4|Midday 6|5558
+2027-01-01|Caribbean Multi-Island|Pick 4|Evening 1|3474
+2027-01-01|Caribbean Multi-Island|Pick 4|Evening 2|9812
+2027-01-01|Caribbean Multi-Island|Pick 4|Evening 3|9825
+2027-01-01|Caribbean Multi-Island|Pick 4|Evening 4|3736
+2027-01-01|Caribbean Multi-Island|Pick 4|Evening 5|3552
+2027-01-01|Caribbean Multi-Island|Pick 4|Evening 6|5492
+2027-01-01|Jamaica|Pick 3|Midday 1|356
+2027-01-01|Jamaica|Pick 3|Midday 2|189
+2027-01-01|Jamaica|Pick 3|Midday 3|100
+2027-01-01|Jamaica|Pick 3|Evening 1|534
+2027-01-01|Jamaica|Pick 3|Evening 2|756
+2027-01-01|Jamaica|Pick 4|Midday 1|6617
+2027-01-01|Jamaica|Pick 4|Midday 2|9921
+2027-01-01|Jamaica|Pick 4|Midday 3|1506
+2027-01-01|Jamaica|Pick 4|Evening 1|1027
+2027-01-01|Jamaica|Pick 4|Evening 2|2696
+2027-01-01|Trinidad and Tobago|Pick 4|Midday 1|9798
+2027-01-01|Trinidad and Tobago|Pick 4|Midday 2|1680
+2027-01-01|Trinidad and Tobago|Pick 4|Evening 1|9617
+2027-01-01|Trinidad and Tobago|Pick 4|Evening 2|6878
 `;

@@ -42147,6 +42147,17 @@
 "status": "verified",
 "updated": "2027-01-01 15:12 CT"
 },
+"2027-01-01|Atlantic Canada|Pick 4|Evening": {
+"added": "2027-01-02 08:23 CT",
+"history": [],
+"number": "2916",
+"sources": [
+"lotterypost",
+"owner board"
+],
+"status": "verified",
+"updated": "2027-01-02 08:23 CT"
+},
 "2027-01-01|California|Pick 3|Evening": {
 "added": "2027-01-01 21:12 CT",
 "history": [],
@@ -42197,6 +42208,17 @@
 "status": "verified",
 "updated": "2027-01-01 15:12 CT"
 },
+"2027-01-01|Connecticut|Pick 3|Evening": {
+"added": "2027-01-02 08:23 CT",
+"history": [],
+"number": "152",
+"sources": [
+"lotterypost",
+"owner board"
+],
+"status": "verified",
+"updated": "2027-01-02 08:23 CT"
+},
 "2027-01-01|Connecticut|Pick 3|Midday": {
 "added": "2027-01-02 00:12 CT",
 "history": [],
@@ -42206,6 +42228,17 @@
 ],
 "status": "verified",
 "updated": "2027-01-02 00:12 CT"
+},
+"2027-01-01|Connecticut|Pick 4|Evening": {
+"added": "2027-01-02 08:23 CT",
+"history": [],
+"number": "8427",
+"sources": [
+"lotterypost",
+"owner board"
+],
+"status": "verified",
+"updated": "2027-01-02 08:23 CT"
 },
 "2027-01-01|Connecticut|Pick 4|Midday": {
 "added": "2027-01-02 00:12 CT",
@@ -42397,6 +42430,50 @@
 "status": "verified",
 "updated": "2027-01-01 15:12 CT"
 },
+"2027-01-01|Idaho|Pick 3|Evening": {
+"added": "2027-01-02 08:23 CT",
+"history": [],
+"number": "310",
+"sources": [
+"lotterypost",
+"owner board"
+],
+"status": "verified",
+"updated": "2027-01-02 08:23 CT"
+},
+"2027-01-01|Idaho|Pick 3|Midday": {
+"added": "2027-01-02 08:23 CT",
+"history": [],
+"number": "884",
+"sources": [
+"lotterypost",
+"owner board"
+],
+"status": "verified",
+"updated": "2027-01-02 08:23 CT"
+},
+"2027-01-01|Idaho|Pick 4|Evening": {
+"added": "2027-01-02 08:23 CT",
+"history": [],
+"number": "0073",
+"sources": [
+"lotterypost",
+"owner board"
+],
+"status": "verified",
+"updated": "2027-01-02 08:23 CT"
+},
+"2027-01-01|Idaho|Pick 4|Midday": {
+"added": "2027-01-02 08:23 CT",
+"history": [],
+"number": "3059",
+"sources": [
+"lotterypost",
+"owner board"
+],
+"status": "verified",
+"updated": "2027-01-02 08:23 CT"
+},
 "2027-01-01|Illinois|Pick 3|Evening": {
 "added": "2027-01-02 00:12 CT",
 "history": [],
@@ -42577,6 +42654,39 @@
 "status": "verified",
 "updated": "2027-01-01 15:12 CT"
 },
+"2027-01-01|Louisiana|Pick 3|Evening": {
+"added": "2027-01-02 08:23 CT",
+"history": [],
+"number": "278",
+"sources": [
+"lotterypost",
+"owner board"
+],
+"status": "verified",
+"updated": "2027-01-02 08:23 CT"
+},
+"2027-01-01|Louisiana|Pick 4|Evening": {
+"added": "2027-01-02 08:23 CT",
+"history": [],
+"number": "8867",
+"sources": [
+"lotterypost",
+"owner board"
+],
+"status": "verified",
+"updated": "2027-01-02 08:23 CT"
+},
+"2027-01-01|Louisiana|Pick 5|Evening": {
+"added": "2027-01-02 08:23 CT",
+"history": [],
+"number": "57746",
+"sources": [
+"lotterypost",
+"owner board"
+],
+"status": "verified",
+"updated": "2027-01-02 08:23 CT"
+},
 "2027-01-01|Maryland|Pick 3|Evening": {
 "added": "2027-01-01 21:12 CT",
 "history": [],
@@ -42747,6 +42857,50 @@
 "status": "verified",
 "updated": "2027-01-01 15:12 CT"
 },
+"2027-01-01|Missouri|Pick 3|Evening": {
+"added": "2027-01-02 08:23 CT",
+"history": [],
+"number": "805",
+"sources": [
+"lotterypost",
+"owner board"
+],
+"status": "verified",
+"updated": "2027-01-02 08:23 CT"
+},
+"2027-01-01|Missouri|Pick 3|Midday": {
+"added": "2027-01-02 08:23 CT",
+"history": [],
+"number": "077",
+"sources": [
+"lotterypost",
+"owner board"
+],
+"status": "verified",
+"updated": "2027-01-02 08:23 CT"
+},
+"2027-01-01|Missouri|Pick 4|Evening": {
+"added": "2027-01-02 08:23 CT",
+"history": [],
+"number": "1882",
+"sources": [
+"lotterypost",
+"owner board"
+],
+"status": "verified",
+"updated": "2027-01-02 08:23 CT"
+},
+"2027-01-01|Missouri|Pick 4|Midday": {
+"added": "2027-01-02 08:23 CT",
+"history": [],
+"number": "8289",
+"sources": [
+"lotterypost",
+"owner board"
+],
+"status": "verified",
+"updated": "2027-01-02 08:23 CT"
+},
 "2027-01-01|Nebraska|Pick 3|Evening": {
 "added": "2027-01-02 00:12 CT",
 "history": [],
@@ -42887,6 +43041,17 @@
 "status": "verified",
 "updated": "2027-01-01 15:12 CT"
 },
+"2027-01-01|North Carolina|Pick 3|Evening": {
+"added": "2027-01-02 08:23 CT",
+"history": [],
+"number": "048",
+"sources": [
+"lotterypost",
+"owner board"
+],
+"status": "verified",
+"updated": "2027-01-02 08:23 CT"
+},
 "2027-01-01|North Carolina|Pick 3|Midday": {
 "added": "2027-01-02 00:12 CT",
 "history": [],
@@ -42896,6 +43061,17 @@
 ],
 "status": "verified",
 "updated": "2027-01-02 00:12 CT"
+},
+"2027-01-01|North Carolina|Pick 4|Evening": {
+"added": "2027-01-02 08:23 CT",
+"history": [],
+"number": "4433",
+"sources": [
+"lotterypost",
+"owner board"
+],
+"status": "verified",
+"updated": "2027-01-02 08:23 CT"
 },
 "2027-01-01|North Carolina|Pick 4|Midday": {
 "added": "2027-01-02 00:12 CT",
@@ -42976,6 +43152,61 @@
 ],
 "status": "verified",
 "updated": "2027-01-02 00:12 CT"
+},
+"2027-01-01|Ontario|Pick 3|Evening": {
+"added": "2027-01-02 08:23 CT",
+"history": [],
+"number": "809",
+"sources": [
+"lotterypost",
+"owner board"
+],
+"status": "verified",
+"updated": "2027-01-02 08:23 CT"
+},
+"2027-01-01|Ontario|Pick 3|Midday": {
+"added": "2027-01-02 08:23 CT",
+"history": [],
+"number": "706",
+"sources": [
+"lotterypost",
+"owner board"
+],
+"status": "verified",
+"updated": "2027-01-02 08:23 CT"
+},
+"2027-01-01|Ontario|Pick 4|Evening": {
+"added": "2027-01-02 08:23 CT",
+"history": [],
+"number": "2481",
+"sources": [
+"lotterypost",
+"owner board"
+],
+"status": "verified",
+"updated": "2027-01-02 08:23 CT"
+},
+"2027-01-01|Ontario|Pick 4|Midday": {
+"added": "2027-01-02 08:23 CT",
+"history": [],
+"number": "5595",
+"sources": [
+"lotterypost",
+"owner board"
+],
+"status": "verified",
+"updated": "2027-01-02 08:23 CT"
+},
+"2027-01-01|Oregon|Pick 4|10pm": {
+"added": "2027-01-02 08:23 CT",
+"history": [],
+"number": "9203",
+"sources": [
+"lotterypost",
+"owner board"
+],
+"status": "verified",
+"updated": "2027-01-02 08:23 CT"
 },
 "2027-01-01|Oregon|Pick 4|1pm": {
 "added": "2027-01-02 00:12 CT",
@@ -43066,6 +43297,28 @@
 ],
 "status": "verified",
 "updated": "2027-01-01 15:12 CT"
+},
+"2027-01-01|Qu\u00e9bec|Pick 3|Evening": {
+"added": "2027-01-02 08:23 CT",
+"history": [],
+"number": "164",
+"sources": [
+"lotterypost",
+"owner board"
+],
+"status": "verified",
+"updated": "2027-01-02 08:23 CT"
+},
+"2027-01-01|Qu\u00e9bec|Pick 4|Evening": {
+"added": "2027-01-02 08:23 CT",
+"history": [],
+"number": "0027",
+"sources": [
+"lotterypost",
+"owner board"
+],
+"status": "verified",
+"updated": "2027-01-02 08:23 CT"
 },
 "2027-01-01|Rhode Island|Pick 4|Evening": {
 "added": "2027-01-02 00:12 CT",
@@ -43480,6 +43733,28 @@
 ],
 "status": "verified",
 "updated": "2027-01-02 00:12 CT"
+},
+"2027-01-01|Western Canada|Pick 3|Evening": {
+"added": "2027-01-02 08:23 CT",
+"history": [],
+"number": "367",
+"sources": [
+"lotterypost",
+"owner board"
+],
+"status": "verified",
+"updated": "2027-01-02 08:23 CT"
+},
+"2027-01-01|Western Canada|Pick 4|Evening": {
+"added": "2027-01-02 08:23 CT",
+"history": [],
+"number": "6434",
+"sources": [
+"lotterypost",
+"owner board"
+],
+"status": "verified",
+"updated": "2027-01-02 08:23 CT"
 },
 "2027-01-01|Wisconsin|Pick 3|Evening": {
 "added": "2027-01-02 00:12 CT",
